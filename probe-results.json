@@ -1,0 +1,194 @@
+[
+  {
+    "domain": "burpee.com",
+    "status": 405,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "johnnyseeds.com",
+    "status": 301,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "parkseed.com",
+    "status": 403,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "trueleafmarket.com",
+    "status": 301,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "botanicalinterests.com",
+    "status": 429,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "rareseeds.com",
+    "status": 301,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "territorialseed.com",
+    "status": 429,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "highmowingseeds.com",
+    "status": 403,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "ferry-morse.com",
+    "status": "ERROR: connect ECONNREFUSED 204.74.99.103:443",
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "reneesgarden.com",
+    "status": 429,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "swallowtailgardenseeds.com",
+    "status": 301,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "outsidepride.com",
+    "status": 301,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "edenbrothers.com",
+    "status": 429,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "downtoearthdistributors.com",
+    "status": 301,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "growershouse.com",
+    "status": 429,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "htgsupply.com",
+    "status": 301,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "gardeners.com",
+    "status": 429,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "springhillnursery.com",
+    "status": 429,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "brentandbeckysbulbs.com",
+    "status": 404,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "amflower.com",
+    "status": 403,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "seedsofchange.com",
+    "status": 403,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "westcoastseeds.com",
+    "status": 429,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "veseys.com",
+    "status": 301,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "stokeseeds.com",
+    "status": 200,
+    "ok": true,
+    "productCount": 1
+  },
+  {
+    "domain": "mcgregors.com",
+    "status": 404,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "agrisupply.com",
+    "status": 301,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "greenhousemegastore.com",
+    "status": 429,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "nurserylive.com",
+    "status": 429,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "greatbiggreenhouse.com",
+    "status": 301,
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "sustainableseeds.com",
+    "status": "ERROR: getaddrinfo ENOTFOUND sustainableseeds.com",
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "mysticflowercompany.com",
+    "status": "ERROR: getaddrinfo ENOTFOUND mysticflowercompany.com",
+    "ok": false,
+    "productCount": 0
+  },
+  {
+    "domain": "almanac.com",
+    "status": 202,
+    "ok": false,
+    "productCount": 0
+  }
+]
