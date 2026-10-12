@@ -1,0 +1,25 @@
+[
+  {
+    "url": "https://js.authorize.net/v1/Accept.js",
+    "purpose": "Card tokenization loader",
+    "handlesCardData": true,
+    "status": 200,
+    "observedSha256": "9f4501c6e024ec5ecc8ec86d5a09b9e603e226ab83149c8f481708bffcbd3f8e",
+    "integrityPolicy": "Provider-hosted dynamic SDK; snapshot hash for change review, not a pinned SRI claim"
+  },
+  {
+    "url": "https://js.authorize.net/v1/AcceptCore.js",
+    "purpose": "Card tokenization implementation",
+    "handlesCardData": true,
+    "status": 200,
+    "observedSha256": "79ec52f0ce86fb27c47d1f860ba62d34ad5fe6cd3778ee0952ac698f52096e81",
+    "integrityPolicy": "Provider-hosted dynamic SDK; snapshot hash for change review, not a pinned SRI claim"
+  },
+  {
+    "origin": "https://cdn.shopify.com",
+    "purpose": "Product images only",
+    "handlesCardData": false,
+    "paymentForm": false,
+    "controls": "HTTPS; CSP img-src; images do not authorize executable script"
+  }
+]

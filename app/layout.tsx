@@ -11,9 +11,10 @@ const displayFont = Spectral({ variable: "--font-display", subsets: ["latin"], w
 const bodyFont = Plus_Jakarta_Sans({ variable: "--font-body", subsets: ["latin"], weight: ["300", "400", "500", "600", "700", "800"] });
 
 export const metadata: Metadata = {
-  title: "Seedhouse & Co. — Garden Seeds & Starter Kits",
+  metadataBase: new URL("https://ericmavora.com"),
+  title: "ERIC MAVORA INC — Garden Seeds & Starter Kits",
   description: "Non-GMO seeds, starter kits, and garden supplies for home growers. Vegetable seeds, herb seeds, flower seeds, tools, and grow supplies.",
-  openGraph: { title: "Seedhouse & Co. — Garden Seeds & Starter Kits", description: "Non-GMO seeds, starter kits, and garden supplies for home growers.", type: "website", locale: "en_US" },
+  openGraph: { title: "ERIC MAVORA INC — Garden Seeds & Starter Kits", description: "Non-GMO seeds, starter kits, and garden supplies for home growers.", type: "website", locale: "en_US" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
 
-export const metadata = { title: "Prop 65 Warning — Seedhouse & Co." };
+export const metadata = { title: "Prop 65 Warning — ERIC MAVORA INC" };
 
 export default function Prop65Page() {
   return (
@@ -23,7 +23,7 @@ export default function Prop65Page() {
         <h2>Your Rights</h2>
         <p>California residents have the right to be informed about exposures to listed chemicals. For more information about your rights, see our <Link href="/privacy" className="text-[var(--accent)] hover:underline">Privacy Policy</Link> and <Link href="/terms" className="text-[var(--accent)] hover:underline">Terms of Service</Link>.</p>
         <h2>Contact</h2>
-        <p>Questions about Prop 65? Contact us at {siteConfig.email} or {siteConfig.phone}. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}.</p>
+        <p>Questions about Prop 65? Contact us at {siteConfig.email}. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}.</p>
       </div>
     </div>
   );

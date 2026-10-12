@@ -1,0 +1,104 @@
+[
+  {
+    "name": "ericmavora.com",
+    "type": "A",
+    "status": 0,
+    "answers": [
+      {
+        "name": "ericmavora.com.",
+        "type": 1,
+        "TTL": 300,
+        "data": "104.21.72.61"
+      },
+      {
+        "name": "ericmavora.com.",
+        "type": 1,
+        "TTL": 300,
+        "data": "172.67.175.243"
+      }
+    ]
+  },
+  {
+    "name": "ericmavora.com",
+    "type": "MX",
+    "status": 0,
+    "answers": [
+      {
+        "name": "ericmavora.com.",
+        "type": 15,
+        "TTL": 300,
+        "data": "39 route2.mx.cloudflare.net."
+      },
+      {
+        "name": "ericmavora.com.",
+        "type": 15,
+        "TTL": 300,
+        "data": "89 route1.mx.cloudflare.net."
+      },
+      {
+        "name": "ericmavora.com.",
+        "type": 15,
+        "TTL": 300,
+        "data": "29 route3.mx.cloudflare.net."
+      }
+    ]
+  },
+  {
+    "name": "ericmavora.com",
+    "type": "TXT",
+    "status": 0,
+    "answers": [
+      {
+        "name": "ericmavora.com.",
+        "type": 16,
+        "TTL": 300,
+        "data": "v=spf1 include:_spf.mx.cloudflare.net ~all"
+      },
+      {
+        "name": "ericmavora.com.",
+        "type": 16,
+        "TTL": 300,
+        "data": "brevo-code:ec4993d28719372929dfcc3ad7e5c9a5"
+      }
+    ]
+  },
+  {
+    "name": "brevo1._domainkey.ericmavora.com",
+    "type": "CNAME",
+    "status": 0,
+    "answers": [
+      {
+        "name": "brevo1._domainkey.ericmavora.com.",
+        "type": 5,
+        "TTL": 300,
+        "data": "b1.ericmavora-com.dkim.brevo.com."
+      }
+    ]
+  },
+  {
+    "name": "brevo2._domainkey.ericmavora.com",
+    "type": "CNAME",
+    "status": 0,
+    "answers": [
+      {
+        "name": "brevo2._domainkey.ericmavora.com.",
+        "type": 5,
+        "TTL": 300,
+        "data": "b2.ericmavora-com.dkim.brevo.com."
+      }
+    ]
+  },
+  {
+    "name": "_dmarc.ericmavora.com",
+    "type": "TXT",
+    "status": 0,
+    "answers": [
+      {
+        "name": "_dmarc.ericmavora.com.",
+        "type": 16,
+        "TTL": 300,
+        "data": "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com"
+      }
+    ]
+  }
+]

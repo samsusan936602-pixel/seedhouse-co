@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-09",
+  "site": "https://ericmavora.com",
+  "release": "20261009-payments-05",
+  "sdkLoaded": true,
+  "sdkCoreLoaded": true,
+  "noIframe": true,
+  "noVisibleProcessorName": true,
+  "mobileNoHorizontalOverflow": true,
+  "feedbackResponseCodes": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "feedbackMode": "browser-only mocked; no card data or gateway charge request",
+  "delayedResponseGhostPopup": false,
+  "serverTestsPassed": 17,
+  "testDraftsRemoved": 4,
+  "browserTestDataCleared": true,
+  "realCardAuthorizationTested": false,
+  "realCaptureTested": false,
+  "realSettlementTested": false,
+  "bankFundingVerified": false
+}

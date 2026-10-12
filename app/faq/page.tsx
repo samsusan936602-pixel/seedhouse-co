@@ -7,10 +7,10 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const FAQS = [
   { cat: "Orders", q: "How long until my order ships?", a: "Orders are processed within 1-2 business days. You will receive a tracking number once your order ships." },
-  { cat: "Orders", q: "Can I modify or cancel my order?", a: "If your order has not shipped yet, contact us at support@seedhouse.shop and we will do our best to accommodate changes." },
+  { cat: "Orders", q: "Can I modify or cancel my order?", a: "If your order has not shipped yet, contact us at support@ericmavora.com and we will do our best to accommodate changes." },
   { cat: "Orders", q: "Do I need an account to order?", a: "No. You can checkout as a guest without creating an account. An account is optional and only needed if you want to track orders or save your address." },
   { cat: "Shipping", q: "Do you ship internationally?", a: "No. We currently ship only within the United States, including APO/FPO addresses and Hawaii/Alaska (with surcharge)." },
-  { cat: "Shipping", q: "How much does shipping cost?", a: `Standard shipping is $7.95. Orders over $75 ship free. Expedited and overnight options are available at checkout.` },
+  { cat: "Shipping", q: "How much does shipping cost?", a: `Standard shipping is $7.95. Orders over $75 ship free. The current checkout displays standard shipping estimates.` },
   { cat: "Shipping", q: "Do you ship to PO Boxes?", a: "Yes, we ship to PO Boxes via USPS. Select standard shipping at checkout." },
   { cat: "Returns", q: "What is your return policy?", a: `We offer a 7-day return window for eligible items. Unopened seed packets and unused tools can be returned. See our Returns page for details.` },
   { cat: "Returns", q: "Can I return opened seed packets?", a: "No. For biosecurity reasons, opened seed packets are non-returnable. If seeds fail to germinate, contact us within 30 days for a replacement." },
@@ -20,10 +20,10 @@ const FAQS = [
   { cat: "Seeds", q: "What is the germination rate?", a: "Germination rates vary by variety and are listed on each seed product page. We test germination annually and update the specifications accordingly." },
   { cat: "Seeds", q: "When should I plant my seeds?", a: "Planting timing depends on your USDA zone and the specific variety. Check the product page for sun requirements and days to maturity, and consult our Garden Guide for zone-specific timing." },
   { cat: "Account", q: "How do I create an account?", a: 'Click the user icon in the header and select "Create Account." You will need your name, email, and a password.' },
-  { cat: "Account", q: "I forgot my password. What do I do?", a: "This is a demo store with mock authentication. In a production environment, you would use the password reset flow." },
-  { cat: "Account", q: "How do I track my order?", a: "Once your order ships, you will receive a tracking number via email. This demo store does not process real orders." },
+  { cat: "Account", q: "I forgot my password. What do I do?", a: "Profiles exist only in the browser where you registered. There is no email password recovery. Clear this site’s browser data to remove a forgotten profile and register again." },
+  { cat: "Account", q: "How do I track my order?", a: "After payment, checkout displays the verified order status and an order reference. Contact support@ericmavora.com with that reference for fulfillment and shipment updates." },
   { cat: "Products", q: "Do you sell gift cards?", a: "Not at this time." },
-  { cat: "Products", q: "Can I buy in bulk?", a: "For bulk seed orders, contact us at support@seedhouse.shop with your requirements." },
+  { cat: "Products", q: "Can I buy in bulk?", a: "For bulk seed orders, contact us at support@ericmavora.com with your requirements." },
 ];
 
 const CATEGORIES = [...new Set(FAQS.map((f) => f.cat))];

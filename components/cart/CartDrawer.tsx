@@ -73,7 +73,7 @@ export function CartDrawer() {
                   </div>
                   <p className="text-xs text-[var(--text-muted)] mb-4">Shipping calculated at checkout</p>
                   <div className="flex gap-3">
-                    <Link href="/checkout" onClick={closeCart} className="flex-1 btn-primary rounded-full py-3 text-center text-sm">Checkout</Link>
+                    <a href="/checkout" onClick={closeCart} className="flex-1 btn-primary rounded-full py-3 text-center text-sm">Checkout</a>
                     <button onClick={closeCart} className="btn-ghost rounded-full px-5 py-3 text-sm">Continue</button>
                   </div>
                 </div>

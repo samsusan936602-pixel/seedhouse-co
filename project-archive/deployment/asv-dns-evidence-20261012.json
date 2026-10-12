@@ -1,0 +1,121 @@
+[
+  {
+    "name": "ericmavora.com",
+    "type": "A",
+    "status": 0,
+    "answers": [
+      {
+        "name": "ericmavora.com.",
+        "type": 1,
+        "TTL": 300,
+        "data": "172.67.175.243"
+      },
+      {
+        "name": "ericmavora.com.",
+        "type": 1,
+        "TTL": 300,
+        "data": "104.21.72.61"
+      }
+    ]
+  },
+  {
+    "name": "ericmavora.com",
+    "type": "AAAA",
+    "status": 0,
+    "answers": [
+      {
+        "name": "ericmavora.com.",
+        "type": 28,
+        "TTL": 300,
+        "data": "2606:4700:3037::ac43:aff3"
+      },
+      {
+        "name": "ericmavora.com.",
+        "type": 28,
+        "TTL": 300,
+        "data": "2606:4700:3030::6815:483d"
+      }
+    ]
+  },
+  {
+    "name": "www.ericmavora.com",
+    "type": "A",
+    "status": 0,
+    "answers": [
+      {
+        "name": "www.ericmavora.com.",
+        "type": 1,
+        "TTL": 300,
+        "data": "172.67.175.243"
+      },
+      {
+        "name": "www.ericmavora.com.",
+        "type": 1,
+        "TTL": 300,
+        "data": "104.21.72.61"
+      }
+    ]
+  },
+  {
+    "name": "www.ericmavora.com",
+    "type": "AAAA",
+    "status": 0,
+    "answers": [
+      {
+        "name": "www.ericmavora.com.",
+        "type": 28,
+        "TTL": 300,
+        "data": "2606:4700:3037::ac43:aff3"
+      },
+      {
+        "name": "www.ericmavora.com.",
+        "type": 28,
+        "TTL": 300,
+        "data": "2606:4700:3030::6815:483d"
+      }
+    ]
+  },
+  {
+    "name": "scan.ericmavora.com",
+    "type": "A",
+    "status": 0,
+    "answers": [
+      {
+        "name": "scan.ericmavora.com.",
+        "type": 1,
+        "TTL": 300,
+        "data": "47.85.106.42"
+      }
+    ]
+  },
+  {
+    "name": "scan.ericmavora.com",
+    "type": "AAAA",
+    "status": 0,
+    "answers": []
+  },
+  {
+    "name": "ericmavora.com",
+    "type": "MX",
+    "answers": [
+      {
+        "name": "ericmavora.com.",
+        "type": 15,
+        "TTL": 300,
+        "data": "39 route2.mx.cloudflare.net."
+      },
+      {
+        "name": "ericmavora.com.",
+        "type": 15,
+        "TTL": 300,
+        "data": "29 route3.mx.cloudflare.net."
+      },
+      {
+        "name": "ericmavora.com.",
+        "type": 15,
+        "TTL": 300,
+        "data": "89 route1.mx.cloudflare.net."
+      }
+    ]
+  }
+]

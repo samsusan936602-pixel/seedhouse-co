@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
 
-export const metadata = { title: "Returns Policy — Seedhouse & Co." };
+export const metadata = { title: "Returns Policy — ERIC MAVORA INC" };
 
 export default function ReturnsPage() {
   return (
@@ -27,7 +27,7 @@ export default function ReturnsPage() {
         <h2>9. Refund Processing</h2>
         <p>Once we receive and inspect your return, a refund will be issued to the original payment method within 5-10 business days. See our <Link href="/refund" className="text-[var(--accent)] hover:underline">Refund Policy</Link> for details.</p>
         <h2>10. Contact Information</h2>
-        <p>Questions about returns? Contact us at {siteConfig.email} or {siteConfig.phone}. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}. See also: <Link href="/shipping" className="text-[var(--accent)] hover:underline">Shipping Policy</Link>, <Link href="/warranty" className="text-[var(--accent)] hover:underline">Warranty Policy</Link>.</p>
+        <p>Questions about returns? Contact us at {siteConfig.email}. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}. See also: <Link href="/shipping" className="text-[var(--accent)] hover:underline">Shipping Policy</Link>, <Link href="/warranty" className="text-[var(--accent)] hover:underline">Warranty Policy</Link>.</p>
       </div>
     </div>
   );

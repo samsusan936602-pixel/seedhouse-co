@@ -1,0 +1,59 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "server": "nginx",
+    "csp": true
+  },
+  {
+    "path": "/shop",
+    "status": 200,
+    "server": "nginx",
+    "csp": true
+  },
+  {
+    "path": "/login",
+    "status": 200,
+    "server": "nginx",
+    "csp": true
+  },
+  {
+    "path": "/register",
+    "status": 200,
+    "server": "nginx",
+    "csp": true
+  },
+  {
+    "path": "/contact",
+    "status": 200,
+    "server": "nginx",
+    "csp": true
+  },
+  {
+    "path": "/robots.txt",
+    "status": 200,
+    "server": "nginx",
+    "csp": true,
+    "body": "User-Agent: *\nAllow: /\nDisallow: /account\nDisallow: /checkout\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /api/\n\nSitemap: https://ericmavora.com/sitemap.xml\n"
+  },
+  {
+    "path": "/sitemap.xml",
+    "status": 200,
+    "server": "nginx",
+    "csp": true,
+    "urls": 190
+  },
+  {
+    "path": "/api/products",
+    "status": 200,
+    "server": "nginx",
+    "csp": true,
+    "products": 169
+  },
+  {
+    "path": "/api/auth/login",
+    "status": 404,
+    "server": "nginx",
+    "csp": true
+  }
+]

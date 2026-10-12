@@ -23,6 +23,7 @@ interface CartStore {
   openCart: () => void;
   closeCart: () => void;
   clear: () => void;
+  refreshPrices: () => Promise<void>;
 }
 
 export const useCartStore = create<CartStore>()(
@@ -39,7 +40,7 @@ export const useCartStore = create<CartStore>()(
             return {
               items: state.items.map((i) =>
                 i.productId === product.id && i.variantId === variant.id
-                  ? { ...i, quantity: i.quantity + quantity }
+                  ? { ...i, price:variant.price, quantity: i.quantity + quantity }
                   : i
               ),
               isOpen: true,
@@ -80,7 +81,18 @@ export const useCartStore = create<CartStore>()(
       openCart: () => set({ isOpen: true }),
       closeCart: () => set({ isOpen: false }),
       clear: () => set({ items: [] }),
+      refreshPrices: async () => {
+        try {
+          const response=await fetch('/api/products',{cache:'no-store'});
+          if(!response.ok)return;
+          const catalog:Product[]=await response.json();
+          set(state=>({items:state.items.map(item=>{
+            const product=catalog.find(p=>p.id===item.productId),variant=product?.variants.find(v=>v.id===item.variantId);
+            return variant?{...item,price:variant.price}:item;
+          })}));
+        }catch{ /* Checkout still calculates the authoritative price on the server. */ }
+      },
     }),
-    { name: "seedhouse-cart" }
+    { name: "ericmavora-cart", partialize: (state) => ({ items: state.items }) }
   )
 );

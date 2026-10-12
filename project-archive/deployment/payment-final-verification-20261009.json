@@ -1,0 +1,11 @@
+{
+  "/checkout": 200,
+  "/api/health": 200,
+  "/api/stripe/webhook": 404,
+  "validWebhook": 200,
+  "invalidWebhook": 401,
+  "verificationDraftsRemoved": 4,
+  "refundsTableReady": true,
+  "publicBundlesChecked": 58,
+  "secretLeaks": 0
+}

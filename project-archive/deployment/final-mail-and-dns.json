@@ -1,0 +1,366 @@
+{
+  "dns_records?per_page=100": {
+    "result": [
+      {
+        "id": "57f37eb6b3c293a5c2cbb2394ecbc639",
+        "name": "ericmavora.com",
+        "type": "A",
+        "content": "47.85.106.42",
+        "proxiable": true,
+        "proxied": true,
+        "ttl": 1,
+        "settings": {},
+        "meta": {},
+        "comment": null,
+        "tags": [],
+        "created_on": "2026-09-23T12:53:27.118907Z",
+        "modified_on": "2026-09-23T13:08:41.454725Z"
+      },
+      {
+        "id": "6839ad74a0d2727b807b07770e1d86ff",
+        "name": "brevo1._domainkey.ericmavora.com",
+        "type": "CNAME",
+        "content": "b1.ericmavora-com.dkim.brevo.com",
+        "proxiable": true,
+        "proxied": false,
+        "ttl": 300,
+        "settings": {
+          "flatten_cname": false
+        },
+        "meta": {},
+        "comment": null,
+        "tags": [],
+        "created_on": "2026-09-23T12:53:27.855789Z",
+        "modified_on": "2026-09-23T12:53:27.855789Z"
+      },
+      {
+        "id": "19ceb372fc9b12e94d7c60b44a536faf",
+        "name": "brevo2._domainkey.ericmavora.com",
+        "type": "CNAME",
+        "content": "b2.ericmavora-com.dkim.brevo.com",
+        "proxiable": true,
+        "proxied": false,
+        "ttl": 300,
+        "settings": {
+          "flatten_cname": false
+        },
+        "meta": {},
+        "comment": null,
+        "tags": [],
+        "created_on": "2026-09-23T12:53:28.283839Z",
+        "modified_on": "2026-09-23T12:53:28.283839Z"
+      },
+      {
+        "id": "6f04c6ede962bf3d74ed07ef95bcbc5f",
+        "name": "www.ericmavora.com",
+        "type": "CNAME",
+        "content": "ericmavora.com",
+        "proxiable": true,
+        "proxied": true,
+        "ttl": 1,
+        "settings": {
+          "flatten_cname": false
+        },
+        "meta": {},
+        "comment": null,
+        "tags": [],
+        "created_on": "2026-09-23T12:53:27.484083Z",
+        "modified_on": "2026-09-23T13:08:41.850777Z"
+      },
+      {
+        "id": "687e0cbf92d5238ee07c6ec6995a86ad",
+        "name": "ericmavora.com",
+        "type": "MX",
+        "content": "route3.mx.cloudflare.net",
+        "priority": 29,
+        "proxiable": false,
+        "proxied": false,
+        "ttl": 1,
+        "settings": {},
+        "meta": {
+          "email_routing": true,
+          "read_only": true
+        },
+        "comment": null,
+        "tags": [],
+        "created_on": "2026-09-23T12:53:30.428553Z",
+        "modified_on": "2026-09-23T12:53:30.428553Z"
+      },
+      {
+        "id": "9005e3bb8bdf1fa213388c97916e7e31",
+        "name": "ericmavora.com",
+        "type": "MX",
+        "content": "route2.mx.cloudflare.net",
+        "priority": 39,
+        "proxiable": false,
+        "proxied": false,
+        "ttl": 1,
+        "settings": {},
+        "meta": {
+          "email_routing": true,
+          "read_only": true
+        },
+        "comment": null,
+        "tags": [],
+        "created_on": "2026-09-23T12:53:30.421538Z",
+        "modified_on": "2026-09-23T12:53:30.421538Z"
+      },
+      {
+        "id": "80c580f55384851c6ecaf8a5694a8243",
+        "name": "ericmavora.com",
+        "type": "MX",
+        "content": "route1.mx.cloudflare.net",
+        "priority": 89,
+        "proxiable": false,
+        "proxied": false,
+        "ttl": 1,
+        "settings": {},
+        "meta": {
+          "email_routing": true,
+          "read_only": true
+        },
+        "comment": null,
+        "tags": [],
+        "created_on": "2026-09-23T12:53:30.414689Z",
+        "modified_on": "2026-09-23T12:53:30.414689Z"
+      },
+      {
+        "id": "0a05d28449ddc4081cdb449ffc220197",
+        "name": "cf2024-1._domainkey.ericmavora.com",
+        "type": "TXT",
+        "content": "\"v=DKIM1; h=sha256; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiweykoi+o48IOGuP7GR3X0MOExCUDY/BCRHoWBnh3rChl7WhdyCxW3jgq1daEjPPqoi7sJvdg5hEQVsgVRQP4DcnQDVjGMbASQtrY4WmB1VebF+RPJB2ECPsEDTpeiI5ZyUAwJaVX7r6bznU67g7LvFq35yIo4sdlmtZGV+i0H4cpYH9+3JJ78k\" \"m4KXwaf9xUJCWF6nxeD+qG6Fyruw1Qlbds2r85U9dkNDVAS3gioCvELryh1TxKGiVTkg4wqHTyHfWsp7KD3WQHYJn0RyfJJu6YEmL77zonn7p2SRMvTMP3ZEXibnC9gz3nnhR6wcYL8Q7zXypKTMD58bTixDSJwIDAQAB\"",
+        "proxiable": false,
+        "proxied": false,
+        "ttl": 1,
+        "settings": {},
+        "meta": {
+          "email_routing": true,
+          "read_only": true
+        },
+        "comment": null,
+        "tags": [],
+        "created_on": "2026-09-23T12:53:30.441344Z",
+        "modified_on": "2026-09-23T12:53:30.441344Z"
+      },
+      {
+        "id": "76589011fe174ed218c381702f6c0e94",
+        "name": "_dmarc.ericmavora.com",
+        "type": "TXT",
+        "content": "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com",
+        "proxiable": false,
+        "proxied": false,
+        "ttl": 300,
+        "settings": {},
+        "meta": {},
+        "comment": null,
+        "tags": [],
+        "created_on": "2026-09-23T12:53:29.06598Z",
+        "modified_on": "2026-09-23T12:53:29.06598Z"
+      },
+      {
+        "id": "7ada71e47a2f91f5d4be7df5587203ba",
+        "name": "ericmavora.com",
+        "type": "TXT",
+        "content": "\"v=spf1 include:_spf.mx.cloudflare.net ~all\"",
+        "proxiable": false,
+        "proxied": false,
+        "ttl": 1,
+        "settings": {},
+        "meta": {},
+        "comment": null,
+        "tags": [],
+        "created_on": "2026-09-23T12:53:30.434868Z",
+        "modified_on": "2026-09-23T12:53:30.434868Z"
+      },
+      {
+        "id": "ab992710d9ce706c512ba191a7795ce4",
+        "name": "ericmavora.com",
+        "type": "TXT",
+        "content": "brevo-code:ec4993d28719372929dfcc3ad7e5c9a5",
+        "proxiable": false,
+        "proxied": false,
+        "ttl": 300,
+        "settings": {},
+        "meta": {},
+        "comment": null,
+        "tags": [],
+        "created_on": "2026-09-23T12:53:28.693576Z",
+        "modified_on": "2026-09-23T12:53:28.693576Z"
+      }
+    ],
+    "success": true,
+    "errors": [],
+    "messages": [],
+    "result_info": {
+      "page": 1,
+      "per_page": 100,
+      "count": 11,
+      "total_count": 11,
+      "total_pages": 1
+    }
+  },
+  "bot_management": {
+    "result": {
+      "enable_js": false,
+      "fight_mode": false,
+      "ai_bots_protection": "disabled",
+      "content_bots_protection": "disabled",
+      "crawler_protection": "disabled",
+      "ai_training": "disabled",
+      "ai_search": "disabled",
+      "ai_user": "disabled",
+      "is_robots_txt_managed": false,
+      "bot_preference_sync_enabled": true,
+      "cf_robots_variant": "policy_only",
+      "ai_bots_migration_opt_out": false,
+      "using_latest_model": true
+    },
+    "success": true,
+    "errors": [],
+    "messages": []
+  },
+  "email/routing": {
+    "result": {
+      "id": "666e33683bf99952ea7e947f607ef5ce",
+      "tag": "666e33683bf99952ea7e947f607ef5ce",
+      "name": "ericmavora.com",
+      "enabled": true,
+      "created": "2026-09-23T12:52:06.095025Z",
+      "modified": "2026-09-23T12:55:19.351409Z",
+      "skip_wizard": false,
+      "support_subaddress": false,
+      "synced": true,
+      "admin_locked": false,
+      "status": "ready"
+    },
+    "success": true,
+    "errors": [],
+    "messages": []
+  },
+  "email/routing/rules": {
+    "result": [
+      {
+        "id": "5a46229d1054455194f8c086f88b7a5a",
+        "tag": "5a46229d1054455194f8c086f88b7a5a",
+        "name": "Support to Gmail",
+        "matchers": [
+          {
+            "type": "literal",
+            "field": "to",
+            "value": "support@ericmavora.com"
+          }
+        ],
+        "actions": [
+          {
+            "type": "forward",
+            "value": [
+              "cupsofchai2021@gmail.com"
+            ]
+          }
+        ],
+        "enabled": true,
+        "priority": 0,
+        "source": "api"
+      },
+      {
+        "id": "2899e7d10aef4270869dbbb6f7db4b3b",
+        "tag": "2899e7d10aef4270869dbbb6f7db4b3b",
+        "name": "Catch-all disabled",
+        "matchers": [
+          {
+            "type": "all"
+          }
+        ],
+        "actions": [
+          {
+            "type": "drop"
+          }
+        ],
+        "enabled": false,
+        "priority": 2147483647,
+        "source": "api"
+      }
+    ],
+    "success": true,
+    "errors": [],
+    "messages": [],
+    "result_info": {
+      "page": 1,
+      "per_page": 20,
+      "count": 2,
+      "total_count": 2
+    }
+  },
+  "email/routing/dns": {
+    "result": [
+      {
+        "name": "ericmavora.com",
+        "content": "route1.mx.cloudflare.net.",
+        "type": "MX",
+        "priority": 89,
+        "ttl": 1
+      },
+      {
+        "name": "ericmavora.com",
+        "content": "route2.mx.cloudflare.net.",
+        "type": "MX",
+        "priority": 39,
+        "ttl": 1
+      },
+      {
+        "name": "ericmavora.com",
+        "content": "route3.mx.cloudflare.net.",
+        "type": "MX",
+        "priority": 29,
+        "ttl": 1
+      },
+      {
+        "name": "cf2024-1._domainkey.ericmavora.com",
+        "content": "\"v=DKIM1; h=sha256; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiweykoi+o48IOGuP7GR3X0MOExCUDY/BCRHoWBnh3rChl7WhdyCxW3jgq1daEjPPqoi7sJvdg5hEQVsgVRQP4DcnQDVjGMbASQtrY4WmB1VebF+RPJB2ECPsEDTpeiI5ZyUAwJaVX7r6bznU67g7LvFq35yIo4sdlmtZGV+i0H4cpYH9+3JJ78km4KXwaf9xUJCWF6nxeD+qG6Fyruw1Qlbds2r85U9dkNDVAS3gioCvELryh1TxKGiVTkg4wqHTyHfWsp7KD3WQHYJn0RyfJJu6YEmL77zonn7p2SRMvTMP3ZEXibnC9gz3nnhR6wcYL8Q7zXypKTMD58bTixDSJwIDAQAB\"",
+        "type": "TXT",
+        "ttl": 1
+      },
+      {
+        "name": "ericmavora.com",
+        "content": "\"v=spf1 include:_spf.mx.cloudflare.net ~all\"",
+        "type": "TXT",
+        "ttl": 1
+      }
+    ],
+    "success": true,
+    "errors": [],
+    "messages": []
+  },
+  "brevo": {
+    "domain": "ericmavora.com",
+    "verified": true,
+    "authenticated": true,
+    "dns_records": {
+      "dkim_record": null,
+      "dkim1Record": {
+        "type": "CNAME",
+        "value": "b1.ericmavora-com.dkim.brevo.com",
+        "host_name": "brevo1._domainkey",
+        "status": true
+      },
+      "dkim2Record": {
+        "type": "CNAME",
+        "value": "b2.ericmavora-com.dkim.brevo.com",
+        "host_name": "brevo2._domainkey",
+        "status": true
+      },
+      "brevo_code": {
+        "type": "TXT",
+        "value": "brevo-code:ec4993d28719372929dfcc3ad7e5c9a5",
+        "host_name": "@",
+        "status": true
+      },
+      "dmarc_record": {
+        "type": "TXT",
+        "value": "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com",
+        "host_name": "_dmarc",
+        "status": true
+      }
+    }
+  }
+}

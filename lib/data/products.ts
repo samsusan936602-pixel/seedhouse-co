@@ -1252,7 +1252,7 @@ export const products: Product[] = [
         "id": "66809192906797",
         "title": "*SALE* 1 OZ STANDARD",
         "price": 29.95,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "*SALE* 1 OZ STANDARD"
       },
@@ -1260,7 +1260,7 @@ export const products: Product[] = [
         "id": "66809192939565",
         "title": "*SALE* 1 OZ STANDARD NT",
         "price": 29.95,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "*SALE* 1 OZ STANDARD NT"
       },
@@ -1652,7 +1652,7 @@ export const products: Product[] = [
         "id": "44609180794925",
         "title": "0.25 LB STANDARD",
         "price": 65.69,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD"
       },
@@ -1660,7 +1660,7 @@ export const products: Product[] = [
         "id": "44609180827693",
         "title": "0.25 LB STANDARD NT",
         "price": 65.69,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD NT"
       },
@@ -1732,7 +1732,7 @@ export const products: Product[] = [
         "id": "44609164148781",
         "title": "0.25 LB STANDARD",
         "price": 39.13,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD"
       },
@@ -1740,7 +1740,7 @@ export const products: Product[] = [
         "id": "44609164181549",
         "title": "0.25 LB STANDARD NT",
         "price": 39.13,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD NT"
       },
@@ -1748,7 +1748,7 @@ export const products: Product[] = [
         "id": "44609164214317",
         "title": "1 LB STANDARD",
         "price": 117.4,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 LB STANDARD"
       },
@@ -1756,7 +1756,7 @@ export const products: Product[] = [
         "id": "44609164247085",
         "title": "1 LB STANDARD NT",
         "price": 117.4,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 LB STANDARD NT"
       }
@@ -1940,7 +1940,7 @@ export const products: Product[] = [
         "id": "44592360292397",
         "title": "500 SEEDS STANDARD",
         "price": 50.18,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "500 SEEDS STANDARD"
       },
@@ -1948,7 +1948,7 @@ export const products: Product[] = [
         "id": "44609231683629",
         "title": "500 SEEDS STANDARD NT",
         "price": 50.18,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "500 SEEDS STANDARD NT"
       },
@@ -2004,7 +2004,7 @@ export const products: Product[] = [
         "id": "44592359964717",
         "title": "500 SEEDS STANDARD",
         "price": 50.74,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "500 SEEDS STANDARD"
       },
@@ -2012,7 +2012,7 @@ export const products: Product[] = [
         "id": "44609231585325",
         "title": "500 SEEDS STANDARD NT",
         "price": 50.74,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "500 SEEDS STANDARD NT"
       },
@@ -2388,7 +2388,7 @@ export const products: Product[] = [
         "id": "44592359178285",
         "title": "500 SEEDS STANDARD",
         "price": 55.02,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "500 SEEDS STANDARD"
       },
@@ -2396,7 +2396,7 @@ export const products: Product[] = [
         "id": "44609230241837",
         "title": "500 SEEDS STANDARD NT",
         "price": 55.02,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "500 SEEDS STANDARD NT"
       },
@@ -2532,7 +2532,7 @@ export const products: Product[] = [
         "id": "44609226342445",
         "title": "1,000 SEEDS STANDARD",
         "price": 76.18,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1,000 SEEDS STANDARD"
       },
@@ -2540,7 +2540,7 @@ export const products: Product[] = [
         "id": "44609226375213",
         "title": "1,000 SEEDS STANDARD NT",
         "price": 76.18,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1,000 SEEDS STANDARD NT"
       }
@@ -2580,7 +2580,7 @@ export const products: Product[] = [
         "id": "44592358588461",
         "title": "500 SEEDS STANDARD",
         "price": 40.43,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "500 SEEDS STANDARD"
       },
@@ -2588,7 +2588,7 @@ export const products: Product[] = [
         "id": "44609218215981",
         "title": "500 SEEDS STANDARD NT",
         "price": 40.43,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "500 SEEDS STANDARD NT"
       },
@@ -2964,7 +2964,7 @@ export const products: Product[] = [
         "id": "44592357539885",
         "title": "500 SEEDS STANDARD",
         "price": 15.44,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "500 SEEDS STANDARD"
       },
@@ -2972,7 +2972,7 @@ export const products: Product[] = [
         "id": "44609177288749",
         "title": "500 SEEDS STANDARD NT",
         "price": 15.44,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "500 SEEDS STANDARD NT"
       },
@@ -3028,7 +3028,7 @@ export const products: Product[] = [
         "id": "44592357408813",
         "title": "0.25 LB STANDARD",
         "price": 25.2,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD"
       },
@@ -3036,7 +3036,7 @@ export const products: Product[] = [
         "id": "44609174339629",
         "title": "0.25 LB STANDARD NT",
         "price": 25.2,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD NT"
       },
@@ -3332,7 +3332,7 @@ export const products: Product[] = [
         "id": "44609184923693",
         "title": "0.25 LB UNTREATED",
         "price": 20.02,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB UNTREATED"
       },
@@ -3340,7 +3340,7 @@ export const products: Product[] = [
         "id": "44609184956461",
         "title": "0.25 LB UNTREATED NT",
         "price": 20.02,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB UNTREATED NT"
       }
@@ -3460,7 +3460,7 @@ export const products: Product[] = [
         "id": "44609167327277",
         "title": "0.25 LB STANDARD",
         "price": 147.33,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD"
       },
@@ -3468,7 +3468,7 @@ export const products: Product[] = [
         "id": "44609167360045",
         "title": "0.25 LB STANDARD NT",
         "price": 147.33,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD NT"
       }
@@ -3780,7 +3780,7 @@ export const products: Product[] = [
         "id": "44609175191597",
         "title": "*SALE* 1 LB STANDARD",
         "price": 209.53,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "*SALE* 1 LB STANDARD"
       },
@@ -3788,7 +3788,7 @@ export const products: Product[] = [
         "id": "44609175224365",
         "title": "*SALE* 1 LB STANDARD NT",
         "price": 209.53,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "*SALE* 1 LB STANDARD NT"
       },
@@ -3796,7 +3796,7 @@ export const products: Product[] = [
         "id": "44592297213997",
         "title": "1 OZ STANDARD",
         "price": 87,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 OZ STANDARD"
       },
@@ -3812,7 +3812,7 @@ export const products: Product[] = [
         "id": "44609175126061",
         "title": "0.25 LB STANDARD",
         "price": 195.75,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD"
       },
@@ -3820,7 +3820,7 @@ export const products: Product[] = [
         "id": "44609175158829",
         "title": "0.25 LB STANDARD NT",
         "price": 195.75,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD NT"
       }
@@ -4020,7 +4020,7 @@ export const products: Product[] = [
         "id": "44609178992685",
         "title": "1 LB STANDARD",
         "price": 449.26,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 LB STANDARD"
       },
@@ -4028,7 +4028,7 @@ export const products: Product[] = [
         "id": "44609179025453",
         "title": "1 LB STANDARD NT",
         "price": 449.26,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 LB STANDARD NT"
       }
@@ -4148,7 +4148,7 @@ export const products: Product[] = [
         "id": "44592295641133",
         "title": "250 SEEDS STANDARD",
         "price": 52.55,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "250 SEEDS STANDARD"
       },
@@ -4156,7 +4156,7 @@ export const products: Product[] = [
         "id": "44609228963885",
         "title": "250 SEEDS STANDARD NT",
         "price": 52.55,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "250 SEEDS STANDARD NT"
       },
@@ -4212,7 +4212,7 @@ export const products: Product[] = [
         "id": "44592295313453",
         "title": "1 OZ STANDARD",
         "price": 8.7,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 OZ STANDARD"
       },
@@ -4220,7 +4220,7 @@ export const products: Product[] = [
         "id": "44609220313133",
         "title": "1 OZ STANDARD NT",
         "price": 8.7,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 OZ STANDARD NT"
       },
@@ -4228,7 +4228,7 @@ export const products: Product[] = [
         "id": "44609220345901",
         "title": "0.25 LB STANDARD",
         "price": 14.15,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD"
       },
@@ -4236,7 +4236,7 @@ export const products: Product[] = [
         "id": "44609220378669",
         "title": "0.25 LB STANDARD NT",
         "price": 14.15,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD NT"
       },
@@ -4372,7 +4372,7 @@ export const products: Product[] = [
         "id": "44592294920237",
         "title": "1 OZ STANDARD",
         "price": 25.76,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 OZ STANDARD"
       },
@@ -4380,7 +4380,7 @@ export const products: Product[] = [
         "id": "44609234042925",
         "title": "1 OZ STANDARD NT",
         "price": 25.76,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 OZ STANDARD NT"
       },
@@ -4676,7 +4676,7 @@ export const products: Product[] = [
         "id": "44609222836269",
         "title": "0.25 LB STANDARD",
         "price": 17.29,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD"
       },
@@ -4684,7 +4684,7 @@ export const products: Product[] = [
         "id": "44609222869037",
         "title": "0.25 LB STANDARD NT",
         "price": 17.29,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD NT"
       },
@@ -4692,7 +4692,7 @@ export const products: Product[] = [
         "id": "44609222901805",
         "title": "1 LB STANDARD",
         "price": 34.58,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 LB STANDARD"
       },
@@ -4700,7 +4700,7 @@ export const products: Product[] = [
         "id": "44609222934573",
         "title": "1 LB STANDARD NT",
         "price": 34.58,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 LB STANDARD NT"
       }
@@ -4916,7 +4916,7 @@ export const products: Product[] = [
         "id": "44609220509741",
         "title": "0.25 LB STANDARD",
         "price": 437.29,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD"
       },
@@ -4924,7 +4924,7 @@ export const products: Product[] = [
         "id": "44609220542509",
         "title": "0.25 LB STANDARD NT",
         "price": 437.29,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD NT"
       },
@@ -4932,7 +4932,7 @@ export const products: Product[] = [
         "id": "44609220575277",
         "title": "1 LB STANDARD",
         "price": 1518.38,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 LB STANDARD"
       },
@@ -4940,7 +4940,7 @@ export const products: Product[] = [
         "id": "44609220608045",
         "title": "1 LB STANDARD NT",
         "price": 1518.38,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 LB STANDARD NT"
       }
@@ -5060,7 +5060,7 @@ export const products: Product[] = [
         "id": "44592292397101",
         "title": "0.25 LB STANDARD",
         "price": 411.92,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD"
       },
@@ -5068,7 +5068,7 @@ export const products: Product[] = [
         "id": "44609227227181",
         "title": "0.25 LB STANDARD NT",
         "price": 411.92,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "0.25 LB STANDARD NT"
       },
@@ -5092,7 +5092,7 @@ export const products: Product[] = [
         "id": "44609227325485",
         "title": "1 LB STANDARD",
         "price": 1430.29,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 LB STANDARD"
       },
@@ -5100,7 +5100,7 @@ export const products: Product[] = [
         "id": "44609227358253",
         "title": "1 LB STANDARD NT",
         "price": 1430.29,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "1 LB STANDARD NT"
       }
@@ -5140,7 +5140,7 @@ export const products: Product[] = [
         "id": "44592288628781",
         "title": "250 SEEDS STANDARD",
         "price": 44.67,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "250 SEEDS STANDARD"
       },
@@ -5148,7 +5148,7 @@ export const products: Product[] = [
         "id": "44609177387053",
         "title": "250 SEEDS STANDARD NT",
         "price": 44.67,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "250 SEEDS STANDARD NT"
       },
@@ -5549,7 +5549,7 @@ export const products: Product[] = [
         "id": "47533076316413",
         "title": "Slate Grey",
         "price": 295.32,
-        "available": false,
+        "available": true,
         "scent": "Slate Grey",
         "size": "1 Packet"
       }
@@ -5594,7 +5594,7 @@ export const products: Product[] = [
         "id": "47528147288317",
         "title": "Slate Grey",
         "price": 293.33,
-        "available": false,
+        "available": true,
         "scent": "Slate Grey",
         "size": "1 Packet"
       },
@@ -6451,7 +6451,7 @@ export const products: Product[] = [
     "slug": "warm-season-garden",
     "title": "Warm Season Garden Seed Bundle",
     "description": "Turn up the heat with a bundle that thrives when the sun is high and the soil is warm. The Warm Season Garden is perfect for late spring through summer planting, with varieties that soak up long days and reward you with an abundant, vibrant harvest. Whether you're dreaming of fresh salsa, grilled veggies, or colorful summer blooms, this collection brings the flavors and the flowers of the warmest ",
-    "price": 40.99,
+    "price": 79.99,
     "compareAtPrice": null,
     "images": [
       "https://cdn.shopify.com/s/files/1/0658/5693/0045/files/FP-COLL-WSG-22216_20Warm_20Season_20Garden_v2.jpg?v=1775678723",
@@ -6476,7 +6476,7 @@ export const products: Product[] = [
       {
         "id": "46814764597501",
         "title": "Standard",
-        "price": 40.99,
+        "price": 79.99,
         "available": true,
         "scent": "Standard",
         "size": "1 Packet"
@@ -6742,7 +6742,7 @@ export const products: Product[] = [
     "slug": "the-beginner-garden",
     "title": "The Beginner’s Garden Seed Bundle",
     "description": "New to gardening? The Beginner’s Garden Bundle is your perfect starting point. Packed with tried-and-true varieties that are easy to grow, forgiving for first-timers, and rewarding to harvest, this bundle takes the guesswork out of gardening. Whether you’ve got a few containers or a full backyard bed, this curated collection sets you up for success with a mix of fresh greens, crunchy veggies, flav",
-    "price": 37.99,
+    "price": 74.99,
     "compareAtPrice": null,
     "images": [
       "https://cdn.shopify.com/s/files/1/0658/5693/0045/files/FP-COLL-TBG-22215_20The_20Beginner_s_20Garden_v2.jpg?v=1775679009",
@@ -6761,7 +6761,7 @@ export const products: Product[] = [
       {
         "id": "46814749688061",
         "title": "Standard",
-        "price": 37.99,
+        "price": 74.99,
         "available": true,
         "scent": "Standard",
         "size": "1 Packet"
@@ -6858,7 +6858,7 @@ export const products: Product[] = [
         "id": "45525427486973",
         "title": "4 Trays / 3\" Deep",
         "price": 17.99,
-        "available": false,
+        "available": true,
         "scent": "4 Trays",
         "size": "3\" Deep"
       },
@@ -6913,7 +6913,7 @@ export const products: Product[] = [
         "id": "45718430449917",
         "title": "15 Gallon - Variety Pack 2 of each - 1, 2, 5, 16 Holes",
         "price": 15.99,
-        "available": false,
+        "available": true,
         "scent": "15 Gallon - Variety Pack 2 of each - 1, 2, 5, 16 Holes",
         "size": "1 Packet"
       },
@@ -6953,7 +6953,7 @@ export const products: Product[] = [
         "id": "45772541526269",
         "title": "60 Gallon - 88 Holes - 1 Cover",
         "price": 18.39,
-        "available": false,
+        "available": true,
         "scent": "60 Gallon - 88 Holes - 1 Cover",
         "size": "1 Packet"
       },
@@ -6961,7 +6961,7 @@ export const products: Product[] = [
         "id": "45772541559037",
         "title": "15 Gallon - 1 Hole -5 Pack",
         "price": 12.79,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "15 Gallon - 1 Hole -5 Pack"
       },
@@ -6969,7 +6969,7 @@ export const products: Product[] = [
         "id": "45772541591805",
         "title": "5 Gallon - 1 Hole - 5 Pack",
         "price": 11.19,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "5 Gallon - 1 Hole - 5 Pack"
       }
@@ -7077,7 +7077,7 @@ export const products: Product[] = [
     "slug": "epic-seed-starting-grow-light-small",
     "title": "Epic Grow Light - Small",
     "description": "Starting seeds indoors just got easier! This Epic Seed Starting Grow Light gives you the ability to start seeds in a more adaptable form. Grow plants year-round indoors and get strong, healthy seedlings.\nUltra-bright, full-spectrum LEDs are engineered for perfect seedlings.\nBetter than fluorescent bulbs are longer lasting and use less energy. The lights last a minimum of 25,000 hours.\nYou control ",
-    "price": 49.99,
+    "price": 79.99,
     "compareAtPrice": null,
     "images": [
       "https://cdn.shopify.com/s/files/1/0658/5693/0045/files/EpicSeedStartingGrowLightSmall2_78dada5f-4198-4454-9ed1-a4cc6738e024.jpg?v=1764609412",
@@ -7093,7 +7093,7 @@ export const products: Product[] = [
       {
         "id": "45525429092605",
         "title": "Standard",
-        "price": 49.99,
+        "price": 79.99,
         "available": true,
         "scent": "Standard",
         "size": "1 Packet"
@@ -7202,7 +7202,7 @@ export const products: Product[] = [
         "id": "45098493083901",
         "title": "Stone",
         "price": 169,
-        "available": false,
+        "available": true,
         "scent": "Stone",
         "size": "1 Packet"
       }
@@ -7443,7 +7443,7 @@ export const products: Product[] = [
     "slug": "harvest-basket",
     "title": "Harvest Basket",
     "description": "Styled after a traditional, New England clamming basket, this harvest basket is not only beautiful but it is sturdy enough to become a family heirloom. Veggies can be rinsed off right in the basket. Crafted of pine, birch and oak with a weather-resistant, hand-rubbed oil finish and food-grade vinyl-coated wire to last many years. From Maine Garden Products.    Features:  Small    16\"L x 9\"W x 5 ¼\"",
-    "price": 54.95,
+    "price": 79.95,
     "compareAtPrice": null,
     "images": [
       "https://cdn.shopify.com/s/files/1/0658/5693/0045/files/9159i_basket-lrg_d2b9abe3-f945-4448-8f23-f50a18016d14.jpg?v=1764611033",
@@ -7459,7 +7459,7 @@ export const products: Product[] = [
       {
         "id": "43922616975613",
         "title": "Large",
-        "price": 54.95,
+        "price": 79.95,
         "available": true,
         "scent": "Large",
         "size": "1 Packet"
@@ -7467,7 +7467,7 @@ export const products: Product[] = [
       {
         "id": "43922616942845",
         "title": "Small",
-        "price": 46.95,
+        "price": 74.95,
         "available": true,
         "scent": "Small",
         "size": "1 Packet"
@@ -7846,7 +7846,7 @@ export const products: Product[] = [
         "id": "8709366612028",
         "title": "36\" 6400K T5HO 24W",
         "price": 49.99,
-        "available": false,
+        "available": true,
         "scent": "36\" 6400K T5HO 24W",
         "size": "1 Packet"
       },
@@ -7917,7 +7917,7 @@ export const products: Product[] = [
         "id": "40037134663740",
         "title": "18\" LED lamp (24W, 2550 Lumens)",
         "price": 84.99,
-        "available": false,
+        "available": true,
         "scent": "18\" LED lamp (24W, 2550 Lumens)",
         "size": "1 Packet"
       }
@@ -8019,7 +8019,7 @@ export const products: Product[] = [
         "id": "40691409256508",
         "title": "Brick Red",
         "price": 11.99,
-        "available": false,
+        "available": true,
         "scent": "Brick Red",
         "size": "1 Packet"
       }
@@ -8105,7 +8105,7 @@ export const products: Product[] = [
         "id": "8709556273212",
         "title": "0.1 g",
         "price": 3.99,
-        "available": false,
+        "available": true,
         "scent": "0.1 g",
         "size": "1 Packet"
       },
@@ -8113,7 +8113,7 @@ export const products: Product[] = [
         "id": "8709556305980",
         "title": "5 g",
         "price": 8.69,
-        "available": false,
+        "available": true,
         "scent": "5 g",
         "size": "1 Packet"
       },
@@ -8162,7 +8162,7 @@ export const products: Product[] = [
     "slug": "48-hole-wood-nesting-trays",
     "title": "48 Hole Wood Nesting Trays",
     "description": "[description action=\"start\"]\nSeven reusable wood trays made of red alder are strapped together to create 48 nesting holes. Wood is the natural habitat for mason bees and provides excellent insulation and moisture control. The front of the trays is burned to provide visual clues that help bees identify their nesting holes. Wood also retains scents left by nesting mason bees, which act as an attract",
-    "price": 47.99,
+    "price": 74.95,
     "compareAtPrice": null,
     "images": [
       "https://cdn.shopify.com/s/files/1/0011/2341/8172/files/DSC08506.jpg?v=1767904846",
@@ -8178,7 +8178,7 @@ export const products: Product[] = [
       {
         "id": "43826865864764",
         "title": "Standard",
-        "price": 47.99,
+        "price": 74.95,
         "available": true,
         "scent": "Standard",
         "size": "1 Packet"
@@ -8305,7 +8305,7 @@ export const products: Product[] = [
         "id": "32697773064252",
         "title": "5g",
         "price": 9.39,
-        "available": false,
+        "available": true,
         "scent": "5g",
         "size": "1 Packet"
       },
@@ -8313,7 +8313,7 @@ export const products: Product[] = [
         "id": "32697772998716",
         "title": "10g",
         "price": 13.59,
-        "available": false,
+        "available": true,
         "scent": "10g",
         "size": "1 Packet"
       },
@@ -8321,7 +8321,7 @@ export const products: Product[] = [
         "id": "41189041602620",
         "title": "226 grams",
         "price": 159.99,
-        "available": false,
+        "available": true,
         "scent": "Standard",
         "size": "226 grams"
       }
@@ -8497,7 +8497,7 @@ export const products: Product[] = [
     "slug": "3-pc-garden-tool-gift-set-20301",
     "title": "Garden Tool Gift Set - 3 pcs.",
     "description": "[description action=\"start\"]\nThis garden tool gift set from Pinebush Home &amp; Garden includes a trowel, cultivator, and a pruner. A perfect as an extra set of tools for an avid gardener or to get a beginner started. [description action=\"end\"][quickfacts action=\"start quickfacts\"] \n\nIncludes a trowel, cultivator, and a pruner\nPerfect present for an avid or beginner gardener\n\n[quickfacts action=\"e",
-    "price": 47.99,
+    "price": 79.95,
     "compareAtPrice": null,
     "images": [
       "https://cdn.shopify.com/s/files/1/0011/2341/8172/files/ZHG2663pc.GardenToolGiftSet20301.jpg?v=1692741907"
@@ -8510,7 +8510,7 @@ export const products: Product[] = [
       {
         "id": "40494072168508",
         "title": "Standard",
-        "price": 47.99,
+        "price": 79.95,
         "available": true,
         "scent": "Standard",
         "size": "1 Packet"

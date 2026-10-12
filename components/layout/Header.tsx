@@ -16,6 +16,8 @@ export function Header() {
   const cartCount = useCartStore((s) => s.items.reduce((n, i) => n + i.quantity, 0));
   const openCart = useCartStore((s) => s.openCart);
   const user = useAuthStore((s) => s.user);
+  const refreshPrices=useCartStore(s=>s.refreshPrices);
+  useEffect(()=>{void refreshPrices();},[refreshPrices]);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -38,7 +40,7 @@ export function Header() {
                 <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[var(--forest)]">
                   <Sprout size={18} className="text-[var(--accent)]" />
                 </span>
-                <span className="font-[var(--font-display)] text-xl font-semibold text-[var(--forest)]">Seedhouse</span>
+                <span className="font-[var(--font-display)] text-xl font-semibold text-[var(--forest)]">Eric Mavora</span>
               </Link>
             </div>
 

@@ -8,7 +8,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "", "/shop", "/about", "/contact", "/faq", "/garden-guide",
     "/privacy", "/terms", "/shipping", "/returns", "/refund",
     "/warranty", "/cookie-policy", "/prop65", "/accessibility",
-    "/login", "/register", "/cart", "/checkout", "/search",
   ].map((path) => ({
     url: `${base}${path}`,
     lastModified: new Date(),

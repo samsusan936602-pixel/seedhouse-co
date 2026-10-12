@@ -9,11 +9,11 @@ export default function AboutPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6">
       <p className="text-sm font-semibold uppercase tracking-wider text-[var(--accent)]">About</p>
-      <h1 className="mt-3 font-[var(--font-display)] text-4xl font-semibold text-[var(--forest)] sm:text-5xl">Seedhouse &amp; Co.</h1>
+      <h1 className="mt-3 font-[var(--font-display)] text-4xl font-semibold text-[var(--forest)] sm:text-5xl">ERIC MAVORA INC</h1>
 
       <div className="mt-8 space-y-6 text-base leading-8 text-[var(--text-secondary)]">
         <p>
-          Seedhouse &amp; Co. is an online store for home gardeners. We source non-GMO seeds, starter kits, garden tools, and grow supplies from multiple suppliers across North America and list them in one place — with full specifications on every product page.
+          ERIC MAVORA INC is an online store for home gardeners. We source non-GMO seeds, starter kits, garden tools, and grow supplies from multiple suppliers across North America and list them in one place — with full specifications on every product page.
         </p>
         <p>
           Every product page includes germination rates, days to maturity, sun requirements, planting depth, and USDA zone information where applicable. The ingredient list and materials are right there. You decide what works for your garden.

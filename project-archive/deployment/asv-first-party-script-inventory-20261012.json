@@ -1,0 +1,237 @@
+{
+  "release": "/srv/ericmavora/releases/20261012-asv-01",
+  "scripts": [
+    {
+      "path": "/_next/static/Xdc4XRubtTvu1bFeRWgV-/_ssgManifest.js",
+      "sha256": "17c66e665a179d40be1a4b87e2c32899f7eaf167bf3df7cfc5038f54eab99e87"
+    },
+    {
+      "path": "/_next/static/Xdc4XRubtTvu1bFeRWgV-/_buildManifest.js",
+      "sha256": "1c69d77f7ceb6bc63906b8cb6bc2dca2754d70f54265d2b50be33c7fa9bf8ad2"
+    },
+    {
+      "path": "/_next/static/chunks/main-app-e68d55ecbd0394e8.js",
+      "sha256": "9ae01c2256aa53fd143ba87296de2cfa0b742591652adcdc6522fdbfb17aacc4"
+    },
+    {
+      "path": "/_next/static/chunks/3700-814cace1dca42679.js",
+      "sha256": "84871607fa2c07ea7c113b306202c722dc5049e9afdb76f49d1a6874e807162f"
+    },
+    {
+      "path": "/_next/static/chunks/1255-5cd2fe06309409a0.js",
+      "sha256": "3d46200b11a286b2baed2b2cbc540f1c3fc75252b36c5a4303874d0480f557f5"
+    },
+    {
+      "path": "/_next/static/chunks/1315-6e48bb84628066ed.js",
+      "sha256": "60cdb789c675fea141e5fb89783275c75d335fd8b8d96ef3b7a328dde2f814a6"
+    },
+    {
+      "path": "/_next/static/chunks/main-024482301abc2954.js",
+      "sha256": "178f6ae6af5b97d817a0e5ad7026455fae2a84a80f4fad6c8b0a513db47a70b1"
+    },
+    {
+      "path": "/_next/static/chunks/webpack-8b2b3db0b72e7539.js",
+      "sha256": "1549077f550e03b38c412c51530181c48004f476e7c99af1493f0cbaf375562c"
+    },
+    {
+      "path": "/_next/static/chunks/polyfills-42372ed130431b0a.js",
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+    },
+    {
+      "path": "/_next/static/chunks/7012-95ace7efb86d30f2.js",
+      "sha256": "910cbce2994be14764c18addd9019de516619cd9f66509d31685bcf58c43c41b"
+    },
+    {
+      "path": "/_next/static/chunks/2619-3c9e02e22d10480a.js",
+      "sha256": "7fe044bde88179fcddab68e119ff3f40e55f3a0ecd8cec7fc420b14c9f350f9b"
+    },
+    {
+      "path": "/_next/static/chunks/2986-384593dab6350607.js",
+      "sha256": "aea60382a2c4243889550c3a944d1ffcf6d72f812217d111d264e90d7ca9a4f5"
+    },
+    {
+      "path": "/_next/static/chunks/4486-69c24fa408ce8be0.js",
+      "sha256": "f2f57c1a2f919fedfc891c52c76afc9176a432acd0971bc682f0d1e1a3335d18"
+    },
+    {
+      "path": "/_next/static/chunks/framework-40b3a18ec967a9d5.js",
+      "sha256": "3feb76100aece561f5264fe20cefc6dce1c96e69e3f7812550926cf052e95866"
+    },
+    {
+      "path": "/_next/static/chunks/53c13509-0afb5ae83300eaf1.js",
+      "sha256": "bfd330d0626d2ba677d8c0716d2057fab81050414a9f9be8ab8ed3f4dca979a8"
+    },
+    {
+      "path": "/_next/static/chunks/4bd1b696-f785427dddbba9fb.js",
+      "sha256": "51a7146e32f6a18a96676813fd791cd1b0265c675292acb31196720ca9e79726"
+    },
+    {
+      "path": "/_next/static/chunks/pages/_error-94812ad32cad7365.js",
+      "sha256": "5092166a2a0f513baeedb5b6be955c8060e8f84108a1243a65033def98c82aac"
+    },
+    {
+      "path": "/_next/static/chunks/pages/_app-6c8c2371b16a04b8.js",
+      "sha256": "be778b8928896623978f1768018e204a287148df6f77ada4ff0bba6e4ba88ec4"
+    },
+    {
+      "path": "/_next/static/chunks/app/layout-8c9ee4e01d74e74c.js",
+      "sha256": "9803fe2c3afea6cb5d8da20d70aeece1a43ad2d615e0dbe7a92d04258ed79fa5"
+    },
+    {
+      "path": "/_next/static/chunks/app/page-68228bfced5ef1d2.js",
+      "sha256": "4ed1d12884fd15c1cbf2ca5d01ad64ef5b53ca933703b86bf3c3c26c65234986"
+    },
+    {
+      "path": "/_next/static/chunks/app/faq/page-5a047d0e33b4ef14.js",
+      "sha256": "10ac3534775119f5292d645bc185bb4afc90e92131816059a5ef135c8cfaebe6"
+    },
+    {
+      "path": "/_next/static/chunks/app/checkout/layout-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/checkout/page-ea4ca5547ae2c0f3.js",
+      "sha256": "4fd7dc93f02f2b1526abc211fe3b7337caec8ad355ed311b4bff6542f0edd49c"
+    },
+    {
+      "path": "/_next/static/chunks/app/accessibility/page-3a40c8f9b56f84fd.js",
+      "sha256": "f3cee66d8d00ea2694116153ac9e2b73c302fcae90c303e9a34a5fac503a9d60"
+    },
+    {
+      "path": "/_next/static/chunks/app/shop/page-18a9b2b4333593d5.js",
+      "sha256": "a9a343e06e5cb0e0b4f7169818d059ea4df3d7bf2d9728d63a53ae3c25e3136c"
+    },
+    {
+      "path": "/_next/static/chunks/app/shipping/page-3a40c8f9b56f84fd.js",
+      "sha256": "f3cee66d8d00ea2694116153ac9e2b73c302fcae90c303e9a34a5fac503a9d60"
+    },
+    {
+      "path": "/_next/static/chunks/app/cookie-policy/page-3a40c8f9b56f84fd.js",
+      "sha256": "f3cee66d8d00ea2694116153ac9e2b73c302fcae90c303e9a34a5fac503a9d60"
+    },
+    {
+      "path": "/_next/static/chunks/app/account/page-ad038d2d223c9669.js",
+      "sha256": "49507d2a7a601d4f86a906f5751c60136785568249329d3d2c1ec25e89a26439"
+    },
+    {
+      "path": "/_next/static/chunks/app/account/layout-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/product/[id]/page-387775ecf3650aa7.js",
+      "sha256": "695f943f6f3307531a917226d84998afaeb46910ce99e8af361026ad5bd7d0f5"
+    },
+    {
+      "path": "/_next/static/chunks/app/register/layout-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/register/page-60672c43231b3dab.js",
+      "sha256": "5a216f8726d3b68bcaa080a5dfab832d4d826416f58c8593562ba8f7555e2a7c"
+    },
+    {
+      "path": "/_next/static/chunks/app/terms/page-3a40c8f9b56f84fd.js",
+      "sha256": "f3cee66d8d00ea2694116153ac9e2b73c302fcae90c303e9a34a5fac503a9d60"
+    },
+    {
+      "path": "/_next/static/chunks/app/_not-found/page-f5dabf20e454b8a3.js",
+      "sha256": "45396d96cb1f7fe58a5be05227edaa0cb5869ceb23f94372cddcd80ea8f982a7"
+    },
+    {
+      "path": "/_next/static/chunks/app/search/page-4ef795ae58bffd16.js",
+      "sha256": "6360b92c0dbf93bce10d7878c41dc8108a46f910f04e424f725f8c5a34a958d0"
+    },
+    {
+      "path": "/_next/static/chunks/app/garden-guide/page-575e6d4fe3dc5a55.js",
+      "sha256": "4defd19c3c60f6a8ff0c0fa70ad537bba01db2f45071f2c40fe3360684fe98a6"
+    },
+    {
+      "path": "/_next/static/chunks/app/robots.txt/route-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/privacy/page-3a40c8f9b56f84fd.js",
+      "sha256": "f3cee66d8d00ea2694116153ac9e2b73c302fcae90c303e9a34a5fac503a9d60"
+    },
+    {
+      "path": "/_next/static/chunks/app/returns/page-3a40c8f9b56f84fd.js",
+      "sha256": "f3cee66d8d00ea2694116153ac9e2b73c302fcae90c303e9a34a5fac503a9d60"
+    },
+    {
+      "path": "/_next/static/chunks/app/cart/layout-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/cart/page-ed95e4df608129d5.js",
+      "sha256": "c7633fb73cea39b538357d8f650f30793c938fcdec1413c6f619325e0015ea38"
+    },
+    {
+      "path": "/_next/static/chunks/app/contact/page-8cf1bf5d16a954c6.js",
+      "sha256": "73a7f3bc180b2534cfe1171320ee359dcf79c09e92b3b448c2de3ef3659cb217"
+    },
+    {
+      "path": "/_next/static/chunks/app/refund/page-3a40c8f9b56f84fd.js",
+      "sha256": "f3cee66d8d00ea2694116153ac9e2b73c302fcae90c303e9a34a5fac503a9d60"
+    },
+    {
+      "path": "/_next/static/chunks/app/about/page-3a40c8f9b56f84fd.js",
+      "sha256": "f3cee66d8d00ea2694116153ac9e2b73c302fcae90c303e9a34a5fac503a9d60"
+    },
+    {
+      "path": "/_next/static/chunks/app/login/layout-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/login/page-33fced5996a534f5.js",
+      "sha256": "3d8296d12dc1b3eebbd2d1724bb48a2266e4904407f8de32767efc189be344d5"
+    },
+    {
+      "path": "/_next/static/chunks/app/sitemap.xml/route-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/api/categories/route-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/api/payments/orders/route-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/api/payments/orders/[id]/route-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/api/payments/orders/[id]/pay/route-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/api/payments/config/route-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/api/payments/webhook/route-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/api/search/route-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/api/products/route-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/api/health/route-523b2e72aed2b3fa.js",
+      "sha256": "2f7a86b47b49d74340b6a12e28e2d5cc650b0373dd27aebdd7452cea78f7bc5e"
+    },
+    {
+      "path": "/_next/static/chunks/app/prop65/page-3a40c8f9b56f84fd.js",
+      "sha256": "f3cee66d8d00ea2694116153ac9e2b73c302fcae90c303e9a34a5fac503a9d60"
+    },
+    {
+      "path": "/_next/static/chunks/app/warranty/page-3a40c8f9b56f84fd.js",
+      "sha256": "f3cee66d8d00ea2694116153ac9e2b73c302fcae90c303e9a34a5fac503a9d60"
+    }
+  ]
+}

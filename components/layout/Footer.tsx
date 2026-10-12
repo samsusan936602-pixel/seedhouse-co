@@ -1,14 +1,11 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
-import { MapPin, Phone, Mail, Sprout, Check } from "lucide-react";
+import { MapPin, Mail, Sprout } from "lucide-react";
 import { siteConfig, categories } from "@/config/site";
 import { VisaIcon, MastercardIcon, AmexIcon, DiscoverIcon, PaypalIcon, ApplePayIcon } from "@/components/ui/PaymentIcons";
 
 export function Footer() {
-  const [email, setEmail] = useState("");
-  const [subscribed, setSubscribed] = useState(false);
 
   return (
     <footer className="forest-section mt-auto">
@@ -19,12 +16,11 @@ export function Footer() {
               <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[var(--accent)]">
                 <Sprout size={18} className="text-[var(--forest)]" />
               </span>
-              <span className="font-[var(--font-display)] text-xl font-semibold text-[var(--bg)]">Seedhouse & Co.</span>
+              <span className="font-[var(--font-display)] text-xl font-semibold text-[var(--bg)]">ERIC MAVORA INC</span>
             </div>
             <p className="mt-4 text-sm leading-6 text-white/60 max-w-xs">{siteConfig.description}</p>
             <div className="mt-6 space-y-2 text-sm text-white/70">
-              <p className="flex items-center gap-2"><MapPin size={16} className="text-[var(--accent)]" /> 500 Madison Ave, Suite 18, New York, NY 10022</p>
-              <p className="flex items-center gap-2"><Phone size={16} className="text-[var(--accent)]" /> {siteConfig.phone}</p>
+              <p className="flex items-center gap-2"><MapPin size={16} className="text-[var(--accent)]" /> 98 N 900 W, Provo, UT 84601</p>
               <p className="flex items-center gap-2"><Mail size={16} className="text-[var(--accent)]" /> {siteConfig.email}</p>
             </div>
           </div>
@@ -52,19 +48,9 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-[var(--accent)]">Newsletter</h3>
-            <p className="mt-4 text-sm text-white/60">Growing tips and new arrivals. Get 15% off your first order.</p>
-            {subscribed ? (
-              <div className="mt-4 flex items-center gap-2 text-sm font-semibold text-[var(--accent)]">
-                <Check size={18} /> You are on the list.
-              </div>
-            ) : (
-              <form className="mt-4 flex flex-col gap-2 sm:flex-row" onSubmit={(e) => { e.preventDefault(); if (email) setSubscribed(true); }}>
-                <label className="sr-only" htmlFor="footer-email">Email address</label>
-                <input id="footer-email" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email address" className="min-w-0 flex-1 rounded-lg border border-white/15 bg-white/5 px-4 py-2.5 text-sm text-white outline-none placeholder:text-white/40 focus:border-[var(--accent)]" />
-                <button type="submit" className="rounded-lg bg-[var(--accent)] px-5 py-2.5 text-sm font-semibold text-[var(--forest)] transition hover:bg-[var(--accent-bright)]">Subscribe</button>
-              </form>
-            )}
+            <h3 className="text-sm font-semibold uppercase tracking-wider text-[var(--accent)]">Here to help</h3>
+            <p className="mt-4 text-sm text-white/60">Questions about our seeds and garden supplies?</p>
+            <a href={`mailto:${siteConfig.email}`} className="mt-4 inline-block text-sm text-white underline">{siteConfig.email}</a>
             <div className="mt-6 flex flex-wrap items-center gap-2" aria-label="Payment brand marks">
               <VisaIcon />
               <MastercardIcon />
@@ -73,6 +59,7 @@ export function Footer() {
               <PaypalIcon />
               <ApplePayIcon />
             </div>
+            <p className="mt-2 text-xs text-white/60">Visa, Mastercard, American Express and Discover are available for card payments. Other brand marks are shown for reference only.</p>
           </div>
         </div>
 

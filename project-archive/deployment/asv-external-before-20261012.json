@@ -1,0 +1,150 @@
+{
+  "validity": "NOT ACCEPTED AS PORT EVIDENCE",
+  "reason": "Transparent proxy accepts TCP connections before backend connection; initial open results are unreliable",
+  "initialResults": [
+    {
+      "host": "47.85.106.42",
+      "port": 22,
+      "state": "open",
+      "banner": "SSH-2.0-OpenSSH_8.0"
+    },
+    {
+      "host": "47.85.106.42",
+      "port": 80,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "47.85.106.42",
+      "port": 443,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "47.85.106.42",
+      "port": 3000,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "47.85.106.42",
+      "port": 3210,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "47.85.106.42",
+      "port": 3211,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "47.85.106.42",
+      "port": 3389,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "47.85.106.42",
+      "port": 9090,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "47.85.106.42",
+      "port": 3306,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "47.85.106.42",
+      "port": 5432,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "47.85.106.42",
+      "port": 6379,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "47.85.106.42",
+      "port": 8080,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "ericmavora.com",
+      "port": 22,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "ericmavora.com",
+      "port": 80,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "ericmavora.com",
+      "port": 443,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "ericmavora.com",
+      "port": 3000,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "ericmavora.com",
+      "port": 3210,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "ericmavora.com",
+      "port": 3211,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "ericmavora.com",
+      "port": 3389,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "ericmavora.com",
+      "port": 9090,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "ericmavora.com",
+      "port": 3306,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "ericmavora.com",
+      "port": 5432,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "ericmavora.com",
+      "port": 6379,
+      "state": "open",
+      "banner": ""
+    },
+    {
+      "host": "ericmavora.com",
+      "port": 8080,
+      "state": "open",
+      "banner": ""
+    }
+  ]
+}

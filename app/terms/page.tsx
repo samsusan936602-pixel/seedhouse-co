@@ -1,20 +1,20 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
 
-export const metadata = { title: "Terms of Service — Seedhouse & Co." };
+export const metadata = { title: "Terms of Service — ERIC MAVORA INC" };
 
 export default function TermsPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16">
       <h1 className="font-[var(--font-display)] text-4xl font-semibold text-[var(--forest)]">Terms of Service</h1>
-      <p className="mt-2 text-sm text-[var(--text-muted)]">Effective: January 1, 2026</p>
+      <p className="mt-2 text-sm text-[var(--text-muted)]">Effective: September 23, 2026</p>
       <div className="prose-legal mt-8">
         <h2>1. Acceptance of Terms</h2>
-        <p>By accessing or using the Seedhouse &amp; Co. website at {siteConfig.url}, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use the website.</p>
+        <p>By accessing or using the ERIC MAVORA INC website at {siteConfig.url}, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use the website.</p>
         <h2>2. Modifications to Terms</h2>
         <p>We reserve the right to modify these Terms at any time. Changes are effective immediately upon posting. Continued use of the website constitutes acceptance of the revised Terms.</p>
         <h2>3. Account Registration</h2>
-        <p>You may create an optional account to track orders and save preferences. You are responsible for maintaining the confidentiality of your account credentials. You must be at least 13 years old to create an account.</p>
+        <p>You may create an optional profile stored only in your current browser. Profiles do not sync across devices and have no email password recovery. You are responsible for maintaining the confidentiality of your account credentials. You must be at least 13 years old to create an account.</p>
         <h2>4. Product Information</h2>
         <p>We strive to provide accurate product descriptions, specifications, and images. However, we do not warrant that product information is error-free. Germination rates and days to maturity are based on supplier data and may vary depending on growing conditions.</p>
         <h2>5. Pricing</h2>
@@ -22,7 +22,7 @@ export default function TermsPage() {
         <h2>6. Orders</h2>
         <p>Orders are subject to acceptance and availability. We may refuse or cancel any order at our discretion. If your order is cancelled, you will receive a full refund.</p>
         <h2>7. Payment</h2>
-        <p>This is a demo store. No real payments are processed. In a production environment, payment would be processed through a secure payment gateway.</p>
+        <p>Credit card payments are available through our secure payment form. Orders are confirmed only after server verification of the transaction. All prices are in USD; checkout tax is $0.00. Shipping follows the rates shown at checkout.</p>
         <h2>8. Shipping</h2>
         <p>We ship within the United States only. For detailed shipping information, please review our <Link href="/shipping" className="text-[var(--accent)] hover:underline">Shipping Policy</Link>.</p>
         <h2>9. Returns</h2>
@@ -32,7 +32,7 @@ export default function TermsPage() {
         <h2>11. User-Generated Content</h2>
         <p>If we enable reviews or comments in the future, you grant us a non-exclusive, royalty-free license to use, reproduce, and display any content you submit. You are responsible for the accuracy and legality of your submissions.</p>
         <h2>12. Prohibited Conduct</h2>
-        <p>You agree not to: (a) use the website for any unlawful purpose; (b) attempt to gain unauthorized access to any part of the website; (c) use automated tools to scrape or copy content; (d) interfere with the proper functioning of the website.</p>
+        <p>You agree not to: (a) use the website for any unlawful purpose; (b) attempt to gain unauthorized access to any part of the website; (c) use automated tools to disrupt the service; (d) interfere with the proper functioning of the website.</p>
         <h2>13. Third-Party Links</h2>
         <p>The website may contain links to third-party websites. We are not responsible for the content or practices of those websites. Accessing third-party links is at your own risk.</p>
         <h2>14. Disclaimer of Warranties</h2>
@@ -68,7 +68,7 @@ export default function TermsPage() {
         <h2>29. Privacy</h2>
         <p>Your use of personal information is governed by our <Link href="/privacy" className="text-[var(--accent)] hover:underline">Privacy Policy</Link> and <Link href="/cookie-policy" className="text-[var(--accent)] hover:underline">Cookie Policy</Link>.</p>
         <h2>30. Contact</h2>
-        <p>Questions about these Terms? Contact us at {siteConfig.email} or {siteConfig.phone}. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}.</p>
+        <p>Questions about these Terms? Contact us at {siteConfig.email}. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}.</p>
       </div>
     </div>
   );

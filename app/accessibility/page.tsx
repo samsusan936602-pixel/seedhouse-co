@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
 
-export const metadata = { title: "Accessibility Statement — Seedhouse & Co." };
+export const metadata = { title: "Accessibility Statement — ERIC MAVORA INC" };
 
 export default function AccessibilityPage() {
   return (
@@ -17,11 +17,11 @@ export default function AccessibilityPage() {
         <h2>Assistive Technology</h2>
         <p>Our website is tested with popular screen readers (NVDA, VoiceOver) and keyboard-only navigation. We use focus-visible outlines and skip-to-content patterns.</p>
         <h2>Contact for Accessibility Issues</h2>
-        <p>If you encounter an accessibility barrier, please contact us at {siteConfig.email} or {siteConfig.phone}. We will respond within 5 business days and work to resolve the issue.</p>
+        <p>If you encounter an accessibility barrier, please contact us at {siteConfig.email}. We will respond within 5 business days and work to resolve the issue.</p>
         <h2>Third-Party Content</h2>
         <p>Some pages may include content from third parties (e.g., payment processors). We are not responsible for the accessibility of third-party content but encourage our partners to meet WCAG standards.</p>
         <h2>Continuous Improvement</h2>
-        <p>We regularly audit our website for accessibility and update our code to address issues. See our <Link href="/terms" className="text-[var(--accent)] hover:underline">Terms of Service</Link> and <Link href="/privacy" className="text-[var(--accent)] hover:underline">Privacy Policy</Link> for more information. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}. Contact: {siteConfig.email}, {siteConfig.phone}.</p>
+        <p>We regularly audit our website for accessibility and update our code to address issues. See our <Link href="/terms" className="text-[var(--accent)] hover:underline">Terms of Service</Link> and <Link href="/privacy" className="text-[var(--accent)] hover:underline">Privacy Policy</Link> for more information. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}. Contact: {siteConfig.email}.</p>
       </div>
     </div>
   );

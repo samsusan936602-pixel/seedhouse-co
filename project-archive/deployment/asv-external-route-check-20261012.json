@@ -1,0 +1,98 @@
+[
+  {
+    "host": "ericmavora.com",
+    "path": "/checkout",
+    "status": "HTTP/1.1 200 OK",
+    "nonceCSP": true,
+    "noStore": true,
+    "legacySoftwareEvidence": false
+  },
+  {
+    "host": "ericmavora.com",
+    "path": "/api/health",
+    "status": "HTTP/1.1 200 OK",
+    "nonceCSP": false,
+    "noStore": true,
+    "legacySoftwareEvidence": false
+  },
+  {
+    "host": "ericmavora.com",
+    "path": "/member.php",
+    "status": "HTTP/1.1 404 Not Found",
+    "nonceCSP": false,
+    "noStore": true,
+    "legacySoftwareEvidence": false
+  },
+  {
+    "host": "ericmavora.com",
+    "path": "/newreply.php",
+    "status": "HTTP/1.1 404 Not Found",
+    "nonceCSP": false,
+    "noStore": true,
+    "legacySoftwareEvidence": false
+  },
+  {
+    "host": "ericmavora.com",
+    "path": "/editpost.php",
+    "status": "HTTP/1.1 404 Not Found",
+    "nonceCSP": false,
+    "noStore": true,
+    "legacySoftwareEvidence": false
+  },
+  {
+    "host": "ericmavora.com",
+    "path": "/api/stripe/webhook",
+    "status": "HTTP/1.1 404 Not Found",
+    "nonceCSP": false,
+    "noStore": true,
+    "legacySoftwareEvidence": false
+  },
+  {
+    "host": "scan.ericmavora.com",
+    "path": "/checkout",
+    "status": "HTTP/1.1 200 OK",
+    "nonceCSP": true,
+    "noStore": true,
+    "retry": "verified externally after initial timeout"
+  },
+  {
+    "host": "scan.ericmavora.com",
+    "path": "/api/health",
+    "status": "HTTP/1.1 200 OK",
+    "nonceCSP": false,
+    "noStore": true,
+    "legacySoftwareEvidence": false
+  },
+  {
+    "host": "scan.ericmavora.com",
+    "path": "/member.php",
+    "status": "HTTP/1.1 404 Not Found",
+    "nonceCSP": false,
+    "noStore": true,
+    "legacySoftwareEvidence": false
+  },
+  {
+    "host": "scan.ericmavora.com",
+    "path": "/newreply.php",
+    "status": "HTTP/1.1 404 Not Found",
+    "nonceCSP": false,
+    "noStore": true,
+    "legacySoftwareEvidence": false
+  },
+  {
+    "host": "scan.ericmavora.com",
+    "path": "/editpost.php",
+    "status": "HTTP/1.1 404 Not Found",
+    "nonceCSP": false,
+    "noStore": true,
+    "legacySoftwareEvidence": false
+  },
+  {
+    "host": "scan.ericmavora.com",
+    "path": "/api/stripe/webhook",
+    "status": "HTTP/1.1 404 Not Found",
+    "nonceCSP": false,
+    "noStore": true,
+    "legacySoftwareEvidence": false
+  }
+]

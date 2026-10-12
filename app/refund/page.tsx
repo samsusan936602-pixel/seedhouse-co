@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
 
-export const metadata = { title: "Refund Policy — Seedhouse & Co." };
+export const metadata = { title: "Refund Policy — ERIC MAVORA INC" };
 
 export default function RefundPage() {
   return (
@@ -27,7 +27,7 @@ export default function RefundPage() {
         <h2>9. Refund Status</h2>
         <p>To check refund status, contact us at {siteConfig.email} with your order number. Include the RMA number provided during the return process.</p>
         <h2>10. Contact</h2>
-        <p>Questions about refunds? Contact us at {siteConfig.email} or {siteConfig.phone}. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}. See also: <Link href="/returns" className="text-[var(--accent)] hover:underline">Returns Policy</Link>, <Link href="/terms" className="text-[var(--accent)] hover:underline">Terms of Service</Link>.</p>
+        <p>Questions about refunds? Contact us at {siteConfig.email}. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}. See also: <Link href="/returns" className="text-[var(--accent)] hover:underline">Returns Policy</Link>, <Link href="/terms" className="text-[var(--accent)] hover:underline">Terms of Service</Link>.</p>
       </div>
     </div>
   );

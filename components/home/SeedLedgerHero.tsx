@@ -21,7 +21,7 @@ export function SeedLedgerHero({ returnsWindowDays, freeShippingThreshold }: See
     <section className="seed-ledger-hero">
       <div className="seed-ledger-hero__backdrop" aria-hidden="true" />
       <div className="seed-ledger-hero__index" aria-hidden="true">
-        <span>Seedhouse</span>
+        <span>Eric Mavora</span>
         <span>Index 010</span>
         <span>01 — 03</span>
       </div>

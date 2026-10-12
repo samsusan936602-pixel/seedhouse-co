@@ -1,13 +1,13 @@
 export const siteConfig = {
-  name: "Seedhouse & Co.",
+  name: "ERIC MAVORA INC",
   tagline: "Garden Seeds & Starter Kits",
   description: "Non-GMO seeds, starter kits, and garden supplies for home growers. Vegetable seeds, herb seeds, flower seeds, tools, and grow supplies.",
-  url: "https://seedhouse.shop",
-  email: "support@seedhouse.shop",
-  phone: "+1-800-555-0310",
-  address: { street: "500 Madison Ave, Suite 18", city: "New York", state: "NY", zip: "10022", country: "United States" },
+  url: "https://ericmavora.com",
+  email: "support@ericmavora.com",
+  
+  address: { street: "98 N 900 W", city: "Provo", state: "UT", zip: "84601", country: "United States" },
   shipping: { freeThreshold: 75, standardRate: 7.95, expeditedRate: 19.95, overnightRate: 34.95 },
-  legal: { companyName: "Seedhouse & Co.", state: "New York", governingLaw: "State of New York, United States of America" },
+  legal: { companyName: "ERIC MAVORA INC", state: "Utah", governingLaw: "State of Utah, United States of America" },
   returnsWindowDays: 7,
 };
 

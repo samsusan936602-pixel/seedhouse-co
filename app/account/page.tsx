@@ -6,7 +6,7 @@ import { useAuthStore } from "@/lib/store/auth";
 import { useCartStore } from "@/lib/store/cart";
 
 export default function AccountPage() {
-  const { user, logout } = useAuthStore();
+  const { user, logout, forgetDevice } = useAuthStore();
   const cartItems = useCartStore((s) => s.items);
 
   if (!user) {
@@ -34,6 +34,8 @@ export default function AccountPage() {
         </button>
       </div>
 
+      <p className="mt-4 text-sm text-[var(--text-secondary)]">This profile is saved only in this browser. It does not sync across devices. Clearing browser data removes it.</p>
+      <button onClick={forgetDevice} className="mt-3 text-sm underline">Delete my profile from this browser</button>
       <div className="mt-8 grid gap-6 sm:grid-cols-2">
         <div className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6">
           <div className="flex items-center gap-3">
@@ -66,7 +68,7 @@ export default function AccountPage() {
             </div>
             <div>
               <p className="font-semibold text-[var(--forest)]">Order History</p>
-              <p className="text-sm text-[var(--text-muted)]">No orders yet. This is a demo store.</p>
+              <p className="text-sm text-[var(--text-muted)]">Local profiles do not sync order history. Your verified order reference is available on the checkout confirmation page. Contact support for order updates.</p>
             </div>
           </div>
         </div>

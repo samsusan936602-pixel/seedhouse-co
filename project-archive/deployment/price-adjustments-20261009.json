@@ -1,0 +1,85 @@
+[
+  {
+    "id": "9034925277437",
+    "title": "Warm Season Garden Seed Bundle",
+    "oldPrice": 40.99,
+    "newPrice": 79.99,
+    "variants": [
+      {
+        "id": "46814764597501",
+        "oldPrice": 40.99,
+        "newPrice": 79.99
+      }
+    ]
+  },
+  {
+    "id": "9034922852605",
+    "title": "The Beginner’s Garden Seed Bundle",
+    "oldPrice": 37.99,
+    "newPrice": 74.99,
+    "variants": [
+      {
+        "id": "46814749688061",
+        "oldPrice": 37.99,
+        "newPrice": 74.99
+      }
+    ]
+  },
+  {
+    "id": "8661756444925",
+    "title": "Epic Grow Light - Small",
+    "oldPrice": 49.99,
+    "newPrice": 79.99,
+    "variants": [
+      {
+        "id": "45525429092605",
+        "oldPrice": 49.99,
+        "newPrice": 79.99
+      }
+    ]
+  },
+  {
+    "id": "8083622953213",
+    "title": "Harvest Basket",
+    "oldPrice": 54.95,
+    "newPrice": 79.95,
+    "variants": [
+      {
+        "id": "43922616975613",
+        "oldPrice": 54.95,
+        "newPrice": 79.95
+      },
+      {
+        "id": "43922616942845",
+        "oldPrice": 46.95,
+        "newPrice": 74.95
+      }
+    ]
+  },
+  {
+    "id": "8795935178812",
+    "title": "48 Hole Wood Nesting Trays",
+    "oldPrice": 47.99,
+    "newPrice": 74.95,
+    "variants": [
+      {
+        "id": "43826865864764",
+        "oldPrice": 47.99,
+        "newPrice": 74.95
+      }
+    ]
+  },
+  {
+    "id": "7076053909564",
+    "title": "Garden Tool Gift Set - 3 pcs.",
+    "oldPrice": 47.99,
+    "newPrice": 79.95,
+    "variants": [
+      {
+        "id": "40494072168508",
+        "oldPrice": 47.99,
+        "newPrice": 79.95
+      }
+    ]
+  }
+]

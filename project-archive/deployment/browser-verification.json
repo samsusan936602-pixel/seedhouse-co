@@ -1,0 +1,23 @@
+{
+  "site": "https://ericmavora.com",
+  "date": "2026-09-23",
+  "passed": [
+    "local registration",
+    "wrong password rejected",
+    "correct password accepted",
+    "session persisted after reload",
+    "no plaintext password stored",
+    "no auth API request captured",
+    "sign out",
+    "delete local profile",
+    "add to cart",
+    "quantity change",
+    "required checkout fields",
+    "contact-shipping-review flow",
+    "payment disabled and card marks displayed",
+    "cart preserved on review",
+    "390px mobile viewport without horizontal overflow",
+    "no page errors reported"
+  ],
+  "cleanup": "test browser localStorage cleared"
+}

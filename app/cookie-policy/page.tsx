@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
 
-export const metadata = { title: "Cookie Policy — Seedhouse & Co." };
+export const metadata = { title: "Cookie Policy — ERIC MAVORA INC" };
 
 export default function CookiePolicyPage() {
   return (
@@ -11,11 +11,11 @@ export default function CookiePolicyPage() {
         <h2>1. What Are Cookies</h2>
         <p>Cookies are small text files stored on your device when you visit a website. They allow the website to remember your actions and preferences over time.</p>
         <h2>2. Necessary Cookies</h2>
-        <p>We use necessary cookies to maintain your shopping cart, save your session, and ensure the website functions properly. These cookies cannot be disabled, as the website would not work without them.</p>
+        <p>We use browser local storage to save your cart and optional local profile. You can remove this data in your browser settings. Local accounts cannot be recovered after removal.</p>
         <h2>3. Analytics Cookies</h2>
         <p>We do not currently use analytics cookies. If we add analytics in the future, we will update this policy and provide an opt-out mechanism.</p>
         <h2>4. Functional Cookies</h2>
-        <p>We use a functional cookie to remember your cookie consent preference. This cookie is set when you dismiss the cookie banner and does not track your activity.</p>
+        <p>We use local storage to remember when you dismiss the storage notice. This preference does not track your activity.</p>
         <h2>5. Third-Party Cookies</h2>
         <p>We do not use third-party cookies at this time. Payment processors and shipping carriers may set their own cookies when you interact with their services, but those are governed by their respective privacy policies.</p>
         <h2>6. Managing Cookies</h2>
@@ -24,7 +24,7 @@ export default function CookiePolicyPage() {
         <p>If we change our cookie practices, we will update this policy and notify users via a prominent notice on the website. The &ldquo;last updated&rdquo; date below will reflect the most recent change.</p>
         <h2>8. CCPA Notice</h2>
         <p>Under CCPA, cookies may constitute a &ldquo;sale&rdquo; of personal information if they share data with third parties for targeted advertising. We do not use cookies for this purpose. See our <Link href="/privacy" className="text-[var(--accent)] hover:underline">Privacy Policy</Link> for more information about your CCPA rights.</p>
-        <p>Last updated: January 1, 2026. Contact: {siteConfig.email}, {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}.</p>
+        <p>Last updated: September 23, 2026. Contact: {siteConfig.email}, {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}.</p>
       </div>
     </div>
   );

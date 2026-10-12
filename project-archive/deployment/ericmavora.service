@@ -1,0 +1,27 @@
+[Unit]
+Description=ERIC MAVORA storefront
+After=network.target
+
+[Service]
+Type=simple
+User=ericmavora
+Group=ericmavora
+WorkingDirectory=/srv/ericmavora/current/.next/standalone
+Environment=NODE_ENV=production
+Environment=HOSTNAME=127.0.0.1
+Environment=PORT=3210
+Environment=NODE_OPTIONS=--max-old-space-size=384
+ExecStart=/opt/ericmavora/runtime/current/bin/node server.js
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/ericmavora
+MemoryMax=512M
+TasksMax=128
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

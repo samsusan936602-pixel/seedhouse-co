@@ -61,7 +61,7 @@ export default function CartPage() {
         </div>
         <p className="mt-2 text-xs text-[var(--text-muted)]">Shipping calculated at checkout. Free shipping on orders over ${siteConfig.shipping.freeThreshold}.</p>
         <div className="mt-6 flex gap-3">
-          <Link href="/checkout" className="flex-1 btn-primary rounded-full py-3 text-center text-sm">Checkout</Link>
+          <a href="/checkout" className="flex-1 btn-primary rounded-full py-3 text-center text-sm">Checkout</a>
           <Link href="/shop" className="btn-ghost rounded-full px-6 py-3 text-sm">Continue Shopping</Link>
         </div>
         <p className="mt-4 text-center text-xs text-[var(--text-muted)]">No account required — checkout as a guest.</p>

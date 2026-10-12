@@ -1,0 +1,32 @@
+[
+  {
+    "host": "ericmavora.com",
+    "certificateValidated": true,
+    "certExpiry": "Dec 22 12:06:05 2026 GMT",
+    "headers": "HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Mon, 12 Oct 2026 11:05:23 GMT\r\nContent-Type: text/html; charset=utf-8\r\nContent-Length: 60372\r\nConnection: close\r\nVary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding\r\nx-nextjs-cache: HIT\r\nx-nextjs-prerender: 1\r\nx-nextjs-prerender: 1\r\nx-nextjs-stale-time: 300\r\nCache-Control: s-maxage=31536000\r\nETag: \"12kevd8fgxr1akf\"\r\nStrict-Transport-Security: max-age=31536000\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: DENY\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nPermissions-Policy: camera=(), microphone=(), geolocation=()\r\nContent-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://js.authorize.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://cdn.shopify.com; font-src 'self' data:; connect-src 'self' https://js.authorize.net https://api2.authorize.net https://api.authorize.net; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'\r\nCache-Control: no-transform"
+  },
+  {
+    "host": "scan.ericmavora.com",
+    "certificateValidated": true,
+    "certExpiry": "Jan 10 10:04:08 2027 GMT",
+    "headers": "HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Mon, 12 Oct 2026 11:05:25 GMT\r\nContent-Type: text/html; charset=utf-8\r\nContent-Length: 60372\r\nConnection: close\r\nVary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding\r\nx-nextjs-cache: HIT\r\nx-nextjs-prerender: 1\r\nx-nextjs-prerender: 1\r\nx-nextjs-stale-time: 300\r\nCache-Control: s-maxage=31536000\r\nETag: \"12kevd8fgxr1akf\"\r\nStrict-Transport-Security: max-age=31536000\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: DENY\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nPermissions-Policy: camera=(), microphone=(), geolocation=()\r\nContent-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://js.authorize.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://cdn.shopify.com; font-src 'self' data:; connect-src 'self' https://js.authorize.net https://api2.authorize.net https://api.authorize.net; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'\r\nCache-Control: no-transform"
+  },
+  {
+    "host": "www.ericmavora.com",
+    "certificateValidated": true,
+    "certExpiry": "Dec 22 12:06:05 2026 GMT",
+    "headers": "HTTP/1.1 301 Moved Permanently\r\nServer: nginx\r\nDate: Mon, 12 Oct 2026 11:05:26 GMT\r\nContent-Type: text/html\r\nContent-Length: 162\r\nConnection: close\r\nLocation: https://ericmavora.com/"
+  },
+  {
+    "host": "janizorvex.com",
+    "certificateValidated": true,
+    "certExpiry": "Dec 22 12:34:25 2026 GMT",
+    "headers": "HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Mon, 12 Oct 2026 11:05:27 GMT\r\nContent-Type: text/html; charset=utf-8\r\nContent-Length: 60015\r\nConnection: close\r\nVary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding\r\nx-nextjs-cache: HIT\r\nx-nextjs-prerender: 1\r\nx-nextjs-prerender: 1\r\nx-nextjs-stale-time: 300\r\nCache-Control: s-maxage=31536000\r\nETag: \"v5kfr8nd71aai\"\r\nStrict-Transport-Security: max-age=31536000\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: DENY\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nPermissions-Policy: camera=(), microphone=(), geolocation=()\r\nContent-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://cdn.shopify.com https://*.cdn.shopify.com; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'none'"
+  },
+  {
+    "host": "chriszelvora.com",
+    "certificateValidated": true,
+    "certExpiry": "Dec 22 13:03:03 2026 GMT",
+    "headers": "HTTP/1.1 200 OK\r\nServer: nginx\r\nDate: Mon, 12 Oct 2026 11:05:28 GMT\r\nContent-Type: text/html\r\nContent-Length: 63422\r\nLast-Modified: Wed, 23 Sep 2026 13:55:55 GMT\r\nConnection: close\r\nETag: \"6ab3da6b-f7be\"\r\nStrict-Transport-Security: max-age=31536000\r\nX-Content-Type-Options: nosniff\r\nX-Frame-Options: DENY\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nPermissions-Policy: camera=(), microphone=(), geolocation=()\r\nContent-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://cdn.shopify.com https://*.cdn.shopify.com; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'none'\r\nAccept-Ranges: bytes"
+  }
+]

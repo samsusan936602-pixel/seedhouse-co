@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
 
-export const metadata = { title: "Warranty Policy — Seedhouse & Co." };
+export const metadata = { title: "Warranty Policy — ERIC MAVORA INC" };
 
 export default function WarrantyPage() {
   return (
@@ -25,7 +25,7 @@ export default function WarrantyPage() {
         <h2>8. Limitations</h2>
         <p>This warranty is in addition to, not in lieu of, any rights you may have under applicable state laws. Some states do not allow limitations on warranties, so the above limitations may not apply to you.</p>
         <h2>9. Contact</h2>
-        <p>Questions about warranties? Contact us at {siteConfig.email} or {siteConfig.phone}. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}. See also: <Link href="/returns" className="text-[var(--accent)] hover:underline">Returns Policy</Link>, <Link href="/terms" className="text-[var(--accent)] hover:underline">Terms of Service</Link>.</p>
+        <p>Questions about warranties? Contact us at {siteConfig.email}. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}. See also: <Link href="/returns" className="text-[var(--accent)] hover:underline">Returns Policy</Link>, <Link href="/terms" className="text-[var(--accent)] hover:underline">Terms of Service</Link>.</p>
       </div>
     </div>
   );

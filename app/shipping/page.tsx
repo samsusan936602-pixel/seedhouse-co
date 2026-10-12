@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
 
-export const metadata = { title: "Shipping Policy — Seedhouse & Co." };
+export const metadata = { title: "Shipping Policy — ERIC MAVORA INC" };
 
 export default function ShippingPage() {
   return (
@@ -29,7 +29,7 @@ export default function ShippingPage() {
         <h2>10. Shipping Delays Disclaimer</h2>
         <p>We are not responsible for shipping delays caused by carriers, weather events, customs inspections, or other events beyond our control. Estimated delivery times are not guaranteed.</p>
         <h2>11. International Shipping</h2>
-        <p>We do not offer international shipping. If you place an order with an international address, it will be cancelled and refunded. See our <Link href="/returns" className="text-[var(--accent)] hover:underline">Returns Policy</Link> and <Link href="/terms" className="text-[var(--accent)] hover:underline">Terms of Service</Link> for more information. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}. Contact: {siteConfig.email}, {siteConfig.phone}.</p>
+        <p>We do not offer international shipping. If you place an order with an international address, it will be cancelled and refunded. See our <Link href="/returns" className="text-[var(--accent)] hover:underline">Returns Policy</Link> and <Link href="/terms" className="text-[var(--accent)] hover:underline">Terms of Service</Link> for more information. Mailing address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}. Contact: {siteConfig.email}.</p>
       </div>
     </div>
   );

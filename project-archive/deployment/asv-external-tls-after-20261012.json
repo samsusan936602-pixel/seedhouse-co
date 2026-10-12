@@ -1,0 +1,62 @@
+[
+  {
+    "host": "ericmavora.com",
+    "requested": "TLSv1",
+    "network": "external workstation to origin IP with SNI",
+    "accepted": false,
+    "serverRejection": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)"
+  },
+  {
+    "host": "ericmavora.com",
+    "requested": "TLSv1_1",
+    "network": "external workstation to origin IP with SNI",
+    "accepted": false,
+    "serverRejection": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)"
+  },
+  {
+    "host": "ericmavora.com",
+    "requested": "TLSv1_2",
+    "network": "external workstation to origin IP with SNI",
+    "accepted": true,
+    "negotiated": "TLSv1.2",
+    "cipher": "ECDHE-RSA-AES256-GCM-SHA384"
+  },
+  {
+    "host": "ericmavora.com",
+    "requested": "TLSv1_3",
+    "network": "external workstation to origin IP with SNI",
+    "accepted": true,
+    "negotiated": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384"
+  },
+  {
+    "host": "scan.ericmavora.com",
+    "requested": "TLSv1",
+    "network": "external workstation to origin IP with SNI",
+    "accepted": false,
+    "serverRejection": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)"
+  },
+  {
+    "host": "scan.ericmavora.com",
+    "requested": "TLSv1_1",
+    "network": "external workstation to origin IP with SNI",
+    "accepted": false,
+    "serverRejection": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)"
+  },
+  {
+    "host": "scan.ericmavora.com",
+    "requested": "TLSv1_2",
+    "network": "external workstation to origin IP with SNI",
+    "accepted": true,
+    "negotiated": "TLSv1.2",
+    "cipher": "ECDHE-RSA-AES256-GCM-SHA384"
+  },
+  {
+    "host": "scan.ericmavora.com",
+    "requested": "TLSv1_3",
+    "network": "external workstation to origin IP with SNI",
+    "accepted": true,
+    "negotiated": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384"
+  }
+]
